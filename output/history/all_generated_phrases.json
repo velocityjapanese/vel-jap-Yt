@@ -34453,7 +34453,28 @@
       "transliteration": "Yoyaku wa watashi ga yattoku yo.",
       "category": "Making Plans",
       "generated_at": "2026-11-29T12:20:41.371365"
+    },
+    {
+      "english": "Can I use your pencil, please?",
+      "japanese": "ペン貸してくれる？",
+      "transliteration": "Pen kashite kureru?",
+      "category": "School",
+      "generated_at": "2026-11-29T18:05:17.948856"
+    },
+    {
+      "english": "I forgot my homework again.",
+      "japanese": "宿題また忘れた。",
+      "transliteration": "Shukudai mata wasureta.",
+      "category": "School",
+      "generated_at": "2026-11-29T18:05:17.948870"
+    },
+    {
+      "english": "Sorry, I’m late today.",
+      "japanese": "ごめん、今日は遅れた。",
+      "transliteration": "Gomen, kyou wa okureta.",
+      "category": "School",
+      "generated_at": "2026-11-29T18:05:17.948872"
     }
   ],
-  "last_updated": "2026-11-29T12:20:41.371367"
+  "last_updated": "2026-11-29T18:05:17.948874"
 }
