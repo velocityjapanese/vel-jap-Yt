@@ -34411,7 +34411,28 @@
       "transliteration": "Kono misoshiru, ii nioi da ne.",
       "category": "Food",
       "generated_at": "2026-11-28T17:43:22.069940"
+    },
+    {
+      "english": "It’s almost eight, isn’t it?",
+      "japanese": "もう八時だよね？",
+      "transliteration": "Mō hachiji da yo ne?",
+      "category": "Time",
+      "generated_at": "2026-11-29T03:06:15.393441"
+    },
+    {
+      "english": "I wake up at six, every day.",
+      "japanese": "毎日六時に起きるよ。",
+      "transliteration": "Mainichi rokuji ni okiru yo",
+      "category": "Time",
+      "generated_at": "2026-11-29T03:06:15.393457"
+    },
+    {
+      "english": "Can we meet around nine?",
+      "japanese": "九時ごろ会える？",
+      "transliteration": "Kuji goro aeru?",
+      "category": "Time",
+      "generated_at": "2026-11-29T03:06:15.393459"
     }
   ],
-  "last_updated": "2026-11-28T17:43:22.069942"
+  "last_updated": "2026-11-29T03:06:15.393460"
 }
