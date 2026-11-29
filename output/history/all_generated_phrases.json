@@ -34432,7 +34432,28 @@
       "transliteration": "Kuji goro aeru?",
       "category": "Time",
       "generated_at": "2026-11-29T03:06:15.393459"
+    },
+    {
+      "english": "Okay, let's make a plan together.",
+      "japanese": "よし、いっしょに予定を決めよう。",
+      "transliteration": "Yoshi, isshoni yotei o kimeyou.",
+      "category": "Making Plans",
+      "generated_at": "2026-11-29T12:20:41.371352"
+    },
+    {
+      "english": "Let's start with the basics first.",
+      "japanese": "まずは大事なところから決めよう。",
+      "transliteration": "Mazu wa daiji na tokoro kara kimeyou.",
+      "category": "Making Plans",
+      "generated_at": "2026-11-29T12:20:41.371363"
+    },
+    {
+      "english": "I'll handle the booking for us.",
+      "japanese": "予約は私がやっとくよ。",
+      "transliteration": "Yoyaku wa watashi ga yattoku yo.",
+      "category": "Making Plans",
+      "generated_at": "2026-11-29T12:20:41.371365"
     }
   ],
-  "last_updated": "2026-11-29T03:06:15.393460"
+  "last_updated": "2026-11-29T12:20:41.371367"
 }
