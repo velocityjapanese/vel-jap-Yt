@@ -34474,7 +34474,28 @@
       "transliteration": "Gomen, kyou wa okureta.",
       "category": "School",
       "generated_at": "2026-11-29T18:05:17.948872"
+    },
+    {
+      "english": "It’s getting cloudy, I think.",
+      "japanese": "だんだん曇ってきてる、たぶん。",
+      "transliteration": "Dandan kumotte kiru, tabun.",
+      "category": "Weather",
+      "generated_at": "2026-11-30T03:31:22.461040"
+    },
+    {
+      "english": "The wind is strong today, huh?",
+      "japanese": "今日は風が強いね。",
+      "transliteration": "Kyou wa kaze ga tsuyoi ne.",
+      "category": "Weather",
+      "generated_at": "2026-11-30T03:31:22.461054"
+    },
+    {
+      "english": "I can hear thunder outside.",
+      "japanese": "外で雷の音がするよ。",
+      "transliteration": "Soto de kaminari no oto ga suru yo.",
+      "category": "Weather",
+      "generated_at": "2026-11-30T03:31:22.461056"
     }
   ],
-  "last_updated": "2026-11-29T18:05:17.948874"
+  "last_updated": "2026-11-30T03:31:22.461058"
 }
