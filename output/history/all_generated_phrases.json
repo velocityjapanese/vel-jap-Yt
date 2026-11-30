@@ -34495,7 +34495,28 @@
       "transliteration": "Soto de kaminari no oto ga suru yo.",
       "category": "Weather",
       "generated_at": "2026-11-30T03:31:22.461056"
+    },
+    {
+      "english": "I’m sorry, I forgot your message.",
+      "japanese": "ごめんね、メッセージ忘れちゃった。",
+      "transliteration": "Gomennē, messeeji wasurechatta.",
+      "category": "Friends",
+      "generated_at": "2026-11-30T14:10:25.212102"
+    },
+    {
+      "english": "Let’s grab something to eat.",
+      "japanese": "なにか食べに行こ！",
+      "transliteration": "Nani ka tabe ni ikō!",
+      "category": "Friends",
+      "generated_at": "2026-11-30T14:10:25.212114"
+    },
+    {
+      "english": "I’ll be there in ten minutes.",
+      "japanese": "十分で着くよ。",
+      "transliteration": "Juppun de tsuku yo.",
+      "category": "Friends",
+      "generated_at": "2026-11-30T14:10:25.212116"
     }
   ],
-  "last_updated": "2026-11-30T03:31:22.461058"
+  "last_updated": "2026-11-30T14:10:25.212118"
 }
