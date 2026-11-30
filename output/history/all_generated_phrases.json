@@ -34516,7 +34516,28 @@
       "transliteration": "Juppun de tsuku yo.",
       "category": "Friends",
       "generated_at": "2026-11-30T14:10:25.212116"
+    },
+    {
+      "english": "How’s your day going today?",
+      "japanese": "今日、調子はどうですか？",
+      "transliteration": "Kyou, choushi wa dou desu ka?",
+      "category": "Small Talk",
+      "generated_at": "2026-11-30T22:50:27.213459"
+    },
+    {
+      "english": "Good morning! Did you sleep well?",
+      "japanese": "おはよう！よく眠れましたか？",
+      "transliteration": "Ohayou! Yoku nemuremashita ka?",
+      "category": "Small Talk",
+      "generated_at": "2026-11-30T22:50:27.213470"
+    },
+    {
+      "english": "Are you busy right now?",
+      "japanese": "今、忙しいですか？",
+      "transliteration": "Ima, isogashii desu ka?",
+      "category": "Small Talk",
+      "generated_at": "2026-11-30T22:50:27.213471"
     }
   ],
-  "last_updated": "2026-11-30T14:10:25.212118"
+  "last_updated": "2026-11-30T22:50:27.213473"
 }
