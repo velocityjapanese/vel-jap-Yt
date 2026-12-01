@@ -34558,7 +34558,28 @@
       "transliteration": "Kasa o wasuremashita.",
       "category": "Hotel",
       "generated_at": "2026-12-01T10:59:59.737419"
+    },
+    {
+      "english": "Take the first right, please.",
+      "japanese": "いちばん最初の右を曲がってください。",
+      "transliteration": "Ichiban saisho no migi o magatte kudasai.",
+      "category": "Directions",
+      "generated_at": "2026-12-01T21:45:55.979729"
+    },
+    {
+      "english": "At the light, cross and go on.",
+      "japanese": "信号で渡って、そのまま進んでください。",
+      "transliteration": "Shingou de watatte, sono mama susunde kudasai.",
+      "category": "Directions",
+      "generated_at": "2026-12-01T21:45:55.979742"
+    },
+    {
+      "english": "Keep going until you see a pharmacy.",
+      "japanese": "薬局が見えるまで、そのまま進んで。",
+      "transliteration": "Yakkyoku ga mieru made, sono mama susunde.",
+      "category": "Directions",
+      "generated_at": "2026-12-01T21:45:55.979744"
     }
   ],
-  "last_updated": "2026-12-01T10:59:59.737420"
+  "last_updated": "2026-12-01T21:45:55.979746"
 }
