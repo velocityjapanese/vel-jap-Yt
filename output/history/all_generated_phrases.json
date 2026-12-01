@@ -34537,7 +34537,28 @@
       "transliteration": "Ima, isogashii desu ka?",
       "category": "Small Talk",
       "generated_at": "2026-11-30T22:50:27.213471"
+    },
+    {
+      "english": "I am a little tired today.",
+      "japanese": "今日は少し疲れています。",
+      "transliteration": "Kyō wa sukoshi tsukarete imasu.",
+      "category": "Hotel",
+      "generated_at": "2026-12-01T10:59:59.737399"
+    },
+    {
+      "english": "Please speak a little slower.",
+      "japanese": "もう少しゆっくり話してください。",
+      "transliteration": "Mō sukoshi yukkuri hanashite kudasai.",
+      "category": "Hotel",
+      "generated_at": "2026-12-01T10:59:59.737417"
+    },
+    {
+      "english": "I forgot my umbrella.",
+      "japanese": "傘を忘れました。",
+      "transliteration": "Kasa o wasuremashita.",
+      "category": "Hotel",
+      "generated_at": "2026-12-01T10:59:59.737419"
     }
   ],
-  "last_updated": "2026-11-30T22:50:27.213473"
+  "last_updated": "2026-12-01T10:59:59.737420"
 }
