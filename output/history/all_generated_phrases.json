@@ -34579,7 +34579,28 @@
       "transliteration": "Yakkyoku ga mieru made, sono mama susunde.",
       "category": "Directions",
       "generated_at": "2026-12-01T21:45:55.979744"
+    },
+    {
+      "english": "You look great today, seriously.",
+      "japanese": "今日はすごくかっこいいよ。",
+      "transliteration": "Kyou wa sugoku kakko ii yo.",
+      "category": "Compliments",
+      "generated_at": "2026-12-02T07:09:38.670474"
+    },
+    {
+      "english": "That was a super smart answer.",
+      "japanese": "それ、めっちゃいい答えだった。",
+      "transliteration": "Sore, meccha ii kotae datta.",
+      "category": "Compliments",
+      "generated_at": "2026-12-02T07:09:38.670488"
+    },
+    {
+      "english": "Your Japanese sounds really natural.",
+      "japanese": "日本語、めちゃくちゃ自然だね。",
+      "transliteration": "Nihongo, meccha kucha shizen da ne.",
+      "category": "Compliments",
+      "generated_at": "2026-12-02T07:09:38.670490"
     }
   ],
-  "last_updated": "2026-12-01T21:45:55.979746"
+  "last_updated": "2026-12-02T07:09:38.670492"
 }
