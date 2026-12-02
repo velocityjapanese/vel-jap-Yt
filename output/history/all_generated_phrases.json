@@ -34600,7 +34600,28 @@
       "transliteration": "Nihongo, meccha kucha shizen da ne.",
       "category": "Compliments",
       "generated_at": "2026-12-02T07:09:38.670490"
+    },
+    {
+      "english": "Want to go on a date tonight?",
+      "japanese": "今夜、デートしない？",
+      "transliteration": "Kon'ya, deeto shinai?",
+      "category": "Dating",
+      "generated_at": "2026-12-02T17:32:38.102987"
+    },
+    {
+      "english": "I like you, honestly.",
+      "japanese": "正直、好きだよ。",
+      "transliteration": "Shōjiki, suki da yo.",
+      "category": "Dating",
+      "generated_at": "2026-12-02T17:32:38.103004"
+    },
+    {
+      "english": "Can I call you after work?",
+      "japanese": "仕事終わりに電話してもいい？",
+      "transliteration": "Shigoto owari ni denwa shite mo ii?",
+      "category": "Dating",
+      "generated_at": "2026-12-02T17:32:38.103006"
     }
   ],
-  "last_updated": "2026-12-02T07:09:38.670492"
+  "last_updated": "2026-12-02T17:32:38.103007"
 }
