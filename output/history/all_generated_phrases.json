@@ -34621,7 +34621,28 @@
       "transliteration": "Shigoto owari ni denwa shite mo ii?",
       "category": "Dating",
       "generated_at": "2026-12-02T17:32:38.103006"
+    },
+    {
+      "english": "Sorry, I didn’t mean to bother you.",
+      "japanese": "すみません、迷惑かけるつもりはなかったです。",
+      "transliteration": "Sumimasen, meiwaku kakeru tsumori wa nakatta desu.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-03T02:53:36.596874"
+    },
+    {
+      "english": "Sorry about the delay, my fault.",
+      "japanese": "遅れてすみません、私のせいです。",
+      "transliteration": "Okurete sumimasen, watashi no sei desu.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-03T02:53:36.596894"
+    },
+    {
+      "english": "Sorry, I said it wrong.",
+      "japanese": "さっきは言い方が悪かったです。",
+      "transliteration": "Sakki wa iikata ga warukatta desu.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-03T02:53:36.596897"
     }
   ],
-  "last_updated": "2026-12-02T17:32:38.103007"
+  "last_updated": "2026-12-03T02:53:36.596899"
 }
