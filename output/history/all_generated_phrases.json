@@ -34642,7 +34642,28 @@
       "transliteration": "Sakki wa iikata ga warukatta desu.",
       "category": "Apologizing",
       "generated_at": "2026-12-03T02:53:36.596897"
+    },
+    {
+      "english": "Excuse me, where is the shoes section?",
+      "japanese": "すみません、靴売り場はどこですか？",
+      "transliteration": "Sumimasen, kutsu uri ba wa doko desu ka?",
+      "category": "Shopping",
+      "generated_at": "2026-12-03T11:54:28.591607"
+    },
+    {
+      "english": "This color is sold out, right?",
+      "japanese": "この色、もうないんですか？",
+      "transliteration": "Kono iro, mou na in desu ka?",
+      "category": "Shopping",
+      "generated_at": "2026-12-03T11:54:28.591623"
+    },
+    {
+      "english": "Is there a discount for members?",
+      "japanese": "会員割引ありますか？",
+      "transliteration": "Kaiin waribiki ga arimasu ka?",
+      "category": "Shopping",
+      "generated_at": "2026-12-03T11:54:28.591626"
     }
   ],
-  "last_updated": "2026-12-03T02:53:36.596899"
+  "last_updated": "2026-12-03T11:54:28.591628"
 }
