@@ -34663,7 +34663,28 @@
       "transliteration": "Kaiin waribiki ga arimasu ka?",
       "category": "Shopping",
       "generated_at": "2026-12-03T11:54:28.591626"
+    },
+    {
+      "english": "Thanks for your help today.",
+      "japanese": "今日のご協力、ありがとうございます。",
+      "transliteration": "Kyou no gokyouryoku, arigatou gozaimasu.",
+      "category": "Business",
+      "generated_at": "2026-12-03T21:37:27.881870"
+    },
+    {
+      "english": "Please send me the details.",
+      "japanese": "詳しい内容を送ってください。",
+      "transliteration": "Kowai naiyou o okutte kudasai.",
+      "category": "Business",
+      "generated_at": "2026-12-03T21:37:27.881887"
+    },
+    {
+      "english": "Could we reschedule the meeting?",
+      "japanese": "会議の時間、変更できますか？",
+      "transliteration": "Kaigi no jikan, henkou dekimasu ka?",
+      "category": "Business",
+      "generated_at": "2026-12-03T21:37:27.881889"
     }
   ],
-  "last_updated": "2026-12-03T11:54:28.591628"
+  "last_updated": "2026-12-03T21:37:27.881891"
 }
