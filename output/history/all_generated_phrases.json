@@ -34684,7 +34684,28 @@
       "transliteration": "Kaigi no jikan, henkou dekimasu ka?",
       "category": "Business",
       "generated_at": "2026-12-03T21:37:27.881889"
+    },
+    {
+      "english": "I think I'm getting a cold,",
+      "japanese": "風邪ひきそうだな。",
+      "transliteration": "Kaze hikisō da na.",
+      "category": "Health",
+      "generated_at": "2026-12-04T04:41:27.267140"
+    },
+    {
+      "english": "My stomach feels upset,",
+      "japanese": "お腹が気持ち悪い。",
+      "transliteration": "Onaka ga kimochi warui.",
+      "category": "Health",
+      "generated_at": "2026-12-04T04:41:27.267154"
+    },
+    {
+      "english": "I might need a rest,",
+      "japanese": "今日はちょっと休んだほうがいい。",
+      "transliteration": "Kyō wa chotto yasunda hō ga ii.",
+      "category": "Health",
+      "generated_at": "2026-12-04T04:41:27.267156"
     }
   ],
-  "last_updated": "2026-12-03T21:37:27.881891"
+  "last_updated": "2026-12-04T04:41:27.267158"
 }
