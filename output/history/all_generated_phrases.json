@@ -34705,7 +34705,28 @@
       "transliteration": "Kyō wa chotto yasunda hō ga ii.",
       "category": "Health",
       "generated_at": "2026-12-04T04:41:27.267156"
+    },
+    {
+      "english": "My password isn't working, again.",
+      "japanese": "パスワードがまた通りません。",
+      "transliteration": "Pasuwaado ga mata toorimasen.",
+      "category": "Technology",
+      "generated_at": "2026-12-04T11:06:50.775720"
+    },
+    {
+      "english": "The app is freezing on me.",
+      "japanese": "アプリが固まっちゃいます。",
+      "transliteration": "Apurii ga katamaacchaimasu.",
+      "category": "Technology",
+      "generated_at": "2026-12-04T11:06:50.775737"
+    },
+    {
+      "english": "I need to update this app.",
+      "japanese": "このアプリ、アップデートしたいです。",
+      "transliteration": "Kono apuri, appuデeto shitai desu.",
+      "category": "Technology",
+      "generated_at": "2026-12-04T11:06:50.775738"
     }
   ],
-  "last_updated": "2026-12-04T04:41:27.267158"
+  "last_updated": "2026-12-04T11:06:50.775740"
 }
