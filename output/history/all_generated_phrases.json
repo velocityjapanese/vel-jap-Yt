@@ -34726,7 +34726,28 @@
       "transliteration": "Kono apuri, appuデeto shitai desu.",
       "category": "Technology",
       "generated_at": "2026-12-04T11:06:50.775738"
+    },
+    {
+      "english": "I like cooking after work, a little",
+      "japanese": "仕事のあと、ちょっと料理します",
+      "transliteration": "Shigoto no ato, chotto ryouri shimasu",
+      "category": "Hobbies",
+      "generated_at": "2026-12-04T18:15:34.903072"
+    },
+    {
+      "english": "I go for a morning run, every weekend",
+      "japanese": "毎週末、朝ランします",
+      "transliteration": "Maishuumatsu, asa ran shimasu",
+      "category": "Hobbies",
+      "generated_at": "2026-12-04T18:15:34.903084"
+    },
+    {
+      "english": "I enjoy taking photos with my friends",
+      "japanese": "友だちと写真を撮るのが好きです",
+      "transliteration": "Tomodachi to shashin o toru no ga suki desu",
+      "category": "Hobbies",
+      "generated_at": "2026-12-04T18:15:34.903086"
     }
   ],
-  "last_updated": "2026-12-04T11:06:50.775740"
+  "last_updated": "2026-12-04T18:15:34.903088"
 }
