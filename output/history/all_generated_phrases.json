@@ -34789,7 +34789,28 @@
       "transliteration": "Tokyo yuki wa kono geeto desu ka?",
       "category": "Airport",
       "generated_at": "2026-12-05T12:24:42.104646"
+    },
+    {
+      "english": "Mom, are you home now?",
+      "japanese": "お母さん、今家にいる？",
+      "transliteration": "Okaasan, ima ie ni iru?",
+      "category": "Family",
+      "generated_at": "2026-12-05T18:19:10.879087"
+    },
+    {
+      "english": "Dad, I’m coming home soon.",
+      "japanese": "お父さん、もうすぐ帰るよ。",
+      "transliteration": "Otōsan, mō sugu kaeru yo.",
+      "category": "Family",
+      "generated_at": "2026-12-05T18:19:10.879099"
+    },
+    {
+      "english": "Let’s eat together, everyone!",
+      "japanese": "みんなで一緒にごはん食べよう。",
+      "transliteration": "Minna de issho ni gohan tabeyō.",
+      "category": "Family",
+      "generated_at": "2026-12-05T18:19:10.879101"
     }
   ],
-  "last_updated": "2026-12-05T12:24:42.104648"
+  "last_updated": "2026-12-05T18:19:10.879103"
 }
