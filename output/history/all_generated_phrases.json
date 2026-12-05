@@ -34768,7 +34768,28 @@
       "transliteration": "Jimoto no raamen o tabetai desu.",
       "category": "Travel",
       "generated_at": "2026-12-05T03:41:38.145403"
+    },
+    {
+      "english": "Where is the baggage claim, please?",
+      "japanese": "手荷物受け取りはどこですか？",
+      "transliteration": "Tebukuro uketori wa doko desu ka?",
+      "category": "Airport",
+      "generated_at": "2026-12-05T12:24:42.104632"
+    },
+    {
+      "english": "How much is the airport taxi?",
+      "japanese": "空港タクシーはいくらですか？",
+      "transliteration": "Kuko takushi wa ikura desu ka?",
+      "category": "Airport",
+      "generated_at": "2026-12-05T12:24:42.104645"
+    },
+    {
+      "english": "Is this the right gate for Tokyo?",
+      "japanese": "東京行きはこのゲートですか？",
+      "transliteration": "Tokyo yuki wa kono geeto desu ka?",
+      "category": "Airport",
+      "generated_at": "2026-12-05T12:24:42.104646"
     }
   ],
-  "last_updated": "2026-12-05T03:41:38.145405"
+  "last_updated": "2026-12-05T12:24:42.104648"
 }
