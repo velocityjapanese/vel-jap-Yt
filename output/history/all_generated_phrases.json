@@ -34747,7 +34747,28 @@
       "transliteration": "Tomodachi to shashin o toru no ga suki desu",
       "category": "Hobbies",
       "generated_at": "2026-12-04T18:15:34.903086"
+    },
+    {
+      "english": "Could you show me that temple?",
+      "japanese": "そのお寺、見せてくれますか。",
+      "transliteration": "Sono o-tera, misete kuremasu ka.",
+      "category": "Travel",
+      "generated_at": "2026-12-05T03:41:38.145387"
+    },
+    {
+      "english": "Is there a cafe around here?",
+      "japanese": "このへんにカフェありますか。",
+      "transliteration": "Kono hen ni kafe ga arimasu ka.",
+      "category": "Travel",
+      "generated_at": "2026-12-05T03:41:38.145401"
+    },
+    {
+      "english": "I’d like to try local ramen.",
+      "japanese": "地元のラーメンを食べたいです。",
+      "transliteration": "Jimoto no raamen o tabetai desu.",
+      "category": "Travel",
+      "generated_at": "2026-12-05T03:41:38.145403"
     }
   ],
-  "last_updated": "2026-12-04T18:15:34.903088"
+  "last_updated": "2026-12-05T03:41:38.145405"
 }
