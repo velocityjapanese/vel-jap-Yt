@@ -34810,7 +34810,28 @@
       "transliteration": "Minna de issho ni gohan tabeyō.",
       "category": "Family",
       "generated_at": "2026-12-05T18:19:10.879101"
+    },
+    {
+      "english": "Hi, taxi please, to Shinjuku Station.",
+      "japanese": "すみません、タクシーで新宿駅までお願いします。",
+      "transliteration": "Sumimasen, takushi de Shinjuku-eki made onegaishimasu.",
+      "category": "Taxi",
+      "generated_at": "2026-12-06T03:19:55.284522"
+    },
+    {
+      "english": "How much to Tokyo Tower, please?",
+      "japanese": "東京タワーまで、いくらですか？",
+      "transliteration": "Tokyo tawaa made, ikura desu ka?",
+      "category": "Taxi",
+      "generated_at": "2026-12-06T03:19:55.284537"
+    },
+    {
+      "english": "Please take me to this address.",
+      "japanese": "この住所までお願いします。",
+      "transliteration": "Kono jusho made onegaishimasu.",
+      "category": "Taxi",
+      "generated_at": "2026-12-06T03:19:55.284539"
     }
   ],
-  "last_updated": "2026-12-05T18:19:10.879103"
+  "last_updated": "2026-12-06T03:19:55.284541"
 }
