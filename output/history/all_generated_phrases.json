@@ -34831,7 +34831,28 @@
       "transliteration": "Kono jusho made onegaishimasu.",
       "category": "Taxi",
       "generated_at": "2026-12-06T03:19:55.284539"
+    },
+    {
+      "english": "Hi, what do you recommend today?",
+      "japanese": "こんにちは、今日おすすめは何ですか？",
+      "transliteration": "Konnichiwa, kyou osusume wa nan desu ka?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-06T12:20:46.877668"
+    },
+    {
+      "english": "Can I get a small latte, please?",
+      "japanese": "小さめのラテをお願いします。",
+      "transliteration": "Chiisame no rate o onegaishimasu.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-06T12:20:46.877681"
+    },
+    {
+      "english": "Do you have decaf coffee?",
+      "japanese": "デカフェありますか？",
+      "transliteration": "Dekafe ga arimasu ka?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-06T12:20:46.877683"
     }
   ],
-  "last_updated": "2026-12-06T03:19:55.284541"
+  "last_updated": "2026-12-06T12:20:46.877685"
 }
