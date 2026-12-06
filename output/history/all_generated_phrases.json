@@ -34852,7 +34852,28 @@
       "transliteration": "Dekafe ga arimasu ka?",
       "category": "Coffee Shop",
       "generated_at": "2026-12-06T12:20:46.877683"
+    },
+    {
+      "english": "Please call the police for me, now.",
+      "japanese": "警察を呼んでください、いますぐ。",
+      "transliteration": "Keisatsu o yonde kudasai, imasugu.",
+      "category": "Emergency",
+      "generated_at": "2026-12-06T18:05:03.478865"
+    },
+    {
+      "english": "I’m choking, I can’t breathe!",
+      "japanese": "息ができません、助けて！",
+      "transliteration": "Iki ga dekimasen, tasukete!",
+      "category": "Emergency",
+      "generated_at": "2026-12-06T18:05:03.478885"
+    },
+    {
+      "english": "Please, stop the bleeding right now.",
+      "japanese": "今すぐ、出血を止めてください。",
+      "transliteration": "Ima sugu, shukketsu o tomete kudasai.",
+      "category": "Emergency",
+      "generated_at": "2026-12-06T18:05:03.478887"
     }
   ],
-  "last_updated": "2026-12-06T12:20:46.877685"
+  "last_updated": "2026-12-06T18:05:03.478888"
 }
