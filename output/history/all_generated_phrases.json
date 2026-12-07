@@ -34915,7 +34915,28 @@
       "transliteration": "Koko hajimete desu, kige ni hanashikakete kudasai.",
       "category": "Introductions",
       "generated_at": "2026-12-07T13:58:26.398012"
+    },
+    {
+      "english": "I’ll start with a small side.",
+      "japanese": "まずは小さいおつまみ頼みます。",
+      "transliteration": "Mazu wa chiisai otsumami tanomimasu.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-07T23:09:44.246957"
+    },
+    {
+      "english": "How long until our food comes?",
+      "japanese": "料理、どれくらいで来ますか？",
+      "transliteration": "Ryouri, dore kurai de kimasu ka?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-07T23:09:44.246969"
+    },
+    {
+      "english": "I’m allergic to peanuts, sorry.",
+      "japanese": "ピーナッツはアレルギーです。",
+      "transliteration": "Piinaッtsu wa arerugii desu.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-07T23:09:44.246971"
     }
   ],
-  "last_updated": "2026-12-07T13:58:26.398014"
+  "last_updated": "2026-12-07T23:09:44.246973"
 }
