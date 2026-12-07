@@ -34873,7 +34873,28 @@
       "transliteration": "Ima sugu, shukketsu o tomete kudasai.",
       "category": "Emergency",
       "generated_at": "2026-12-06T18:05:03.478887"
+    },
+    {
+      "english": "I’ll take two of these, please.",
+      "japanese": "これ二つ、ください。",
+      "transliteration": "Kore futatsu, kudasai.",
+      "category": "Numbers",
+      "generated_at": "2026-12-07T03:35:36.136692"
+    },
+    {
+      "english": "Count with me, starting now.",
+      "japanese": "いまから一緒に数えて。",
+      "transliteration": "Ima kara issho ni kazoete.",
+      "category": "Numbers",
+      "generated_at": "2026-12-07T03:35:36.136709"
+    },
+    {
+      "english": "It’s five past three, right?",
+      "japanese": "三時五分だよね。",
+      "transliteration": "Sanji gofun dayone.",
+      "category": "Numbers",
+      "generated_at": "2026-12-07T03:35:36.136711"
     }
   ],
-  "last_updated": "2026-12-06T18:05:03.478888"
+  "last_updated": "2026-12-07T03:35:36.136713"
 }
