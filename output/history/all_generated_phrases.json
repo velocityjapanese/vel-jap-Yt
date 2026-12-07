@@ -34894,7 +34894,28 @@
       "transliteration": "Sanji gofun dayone.",
       "category": "Numbers",
       "generated_at": "2026-12-07T03:35:36.136711"
+    },
+    {
+      "english": "Hello, I’m starting to learn Japanese.",
+      "japanese": "こんにちは、日本語の勉強を始めました。",
+      "transliteration": "Konnichiwa, Nihongo no benkyou o hajimemashita.",
+      "category": "Introductions",
+      "generated_at": "2026-12-07T13:58:26.397997"
+    },
+    {
+      "english": "Nice to meet you, I’m learning Japanese.",
+      "japanese": "はじめまして、日本語を勉強しています。",
+      "transliteration": "Hajimemashite, Nihongo o benkyou shiteimasu.",
+      "category": "Introductions",
+      "generated_at": "2026-12-07T13:58:26.398011"
+    },
+    {
+      "english": "I’m new here, please say hello to me.",
+      "japanese": "ここ初めてです、気軽に話しかけてください。",
+      "transliteration": "Koko hajimete desu, kige ni hanashikakete kudasai.",
+      "category": "Introductions",
+      "generated_at": "2026-12-07T13:58:26.398012"
     }
   ],
-  "last_updated": "2026-12-07T03:35:36.136713"
+  "last_updated": "2026-12-07T13:58:26.398014"
 }
