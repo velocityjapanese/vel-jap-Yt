@@ -34957,7 +34957,28 @@
       "transliteration": "Hisashiburi! Genki ni shiteru?",
       "category": "Greetings",
       "generated_at": "2026-12-08T07:46:20.361673"
+    },
+    {
+      "english": "I’d like a chicken karaage set, please.",
+      "japanese": "チキンの唐揚げ定食をください。",
+      "transliteration": "Chikin no karaage teishoku o kudasai.",
+      "category": "Food",
+      "generated_at": "2026-12-08T14:58:19.922760"
+    },
+    {
+      "english": "Could I get a side of gyoza?",
+      "japanese": "餃子を一品追加できますか。",
+      "transliteration": "Gyoza o ichi-pin tsuika dekimasu ka.",
+      "category": "Food",
+      "generated_at": "2026-12-08T14:58:19.922774"
+    },
+    {
+      "english": "Do you have vegetarian ramen today?",
+      "japanese": "今日、ベジタブルラーメンありますか。",
+      "transliteration": "Kyou, beji-taburu raamen arimasu ka.",
+      "category": "Food",
+      "generated_at": "2026-12-08T14:58:19.922776"
     }
   ],
-  "last_updated": "2026-12-08T07:46:20.361675"
+  "last_updated": "2026-12-08T14:58:19.922778"
 }
