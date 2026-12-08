@@ -34936,7 +34936,28 @@
       "transliteration": "Piinaッtsu wa arerugii desu.",
       "category": "Restaurant",
       "generated_at": "2026-12-07T23:09:44.246971"
+    },
+    {
+      "english": "Hello! How’s your day going?",
+      "japanese": "こんにちは！今日どうですか。",
+      "transliteration": "Konnichiwa! Kyou dou desu ka.",
+      "category": "Greetings",
+      "generated_at": "2026-12-08T07:46:20.361659"
+    },
+    {
+      "english": "Hey, welcome back! Glad you came.",
+      "japanese": "おかえり！来てくれてうれしい。",
+      "transliteration": "Okaeri! Kite kurete ureshii.",
+      "category": "Greetings",
+      "generated_at": "2026-12-08T07:46:20.361671"
+    },
+    {
+      "english": "Hi! Long time no see, how are you?",
+      "japanese": "久しぶり！元気にしてる？",
+      "transliteration": "Hisashiburi! Genki ni shiteru?",
+      "category": "Greetings",
+      "generated_at": "2026-12-08T07:46:20.361673"
     }
   ],
-  "last_updated": "2026-12-07T23:09:44.246973"
+  "last_updated": "2026-12-08T07:46:20.361675"
 }
