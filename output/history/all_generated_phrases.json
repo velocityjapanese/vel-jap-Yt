@@ -34978,7 +34978,28 @@
       "transliteration": "Kyou, beji-taburu raamen arimasu ka.",
       "category": "Food",
       "generated_at": "2026-12-08T14:58:19.922776"
+    },
+    {
+      "english": "I feel excited about today.",
+      "japanese": "今日が楽しみで、わくわくしてる。",
+      "transliteration": "Kyou ga tanoshimi de, wakuwaku shiteru.",
+      "category": "Emotions",
+      "generated_at": "2026-12-08T21:40:06.725212"
+    },
+    {
+      "english": "I feel relieved after that.",
+      "japanese": "それでほっとした。",
+      "transliteration": "Sore de hotto shita.",
+      "category": "Emotions",
+      "generated_at": "2026-12-08T21:40:06.725231"
+    },
+    {
+      "english": "I’m feeling grateful right now.",
+      "japanese": "今すごくありがたい。",
+      "transliteration": "Ima sugoku arigatai.",
+      "category": "Emotions",
+      "generated_at": "2026-12-08T21:40:06.725234"
     }
   ],
-  "last_updated": "2026-12-08T14:58:19.922778"
+  "last_updated": "2026-12-08T21:40:06.725236"
 }
