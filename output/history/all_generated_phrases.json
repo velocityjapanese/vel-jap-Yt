@@ -34999,7 +34999,28 @@
       "transliteration": "Ima sugoku arigatai.",
       "category": "Emotions",
       "generated_at": "2026-12-08T21:40:06.725234"
+    },
+    {
+      "english": "I wake up, then check the time.",
+      "japanese": "起きて、まず時間を見るよ。",
+      "transliteration": "Okite, mazu jikan o miru yo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-09T06:49:59.453717"
+    },
+    {
+      "english": "I drink some water, then breathe.",
+      "japanese": "水を一口飲んで、深呼吸する。",
+      "transliteration": "Mizu o hitokuchi nonde, shinkokyuu suru.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-09T06:49:59.453730"
+    },
+    {
+      "english": "I shower quickly, so I’m ready.",
+      "japanese": "さっとシャワーして、すぐ支度する。",
+      "transliteration": "Satto shawaa shite, sugu shitaku suru.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-09T06:49:59.453733"
     }
   ],
-  "last_updated": "2026-12-08T21:40:06.725236"
+  "last_updated": "2026-12-09T06:49:59.453735"
 }
