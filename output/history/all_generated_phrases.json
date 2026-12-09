@@ -35020,7 +35020,28 @@
       "transliteration": "Satto shawaa shite, sugu shitaku suru.",
       "category": "Daily Routine",
       "generated_at": "2026-12-09T06:49:59.453733"
+    },
+    {
+      "english": "It’s already 6:30, isn’t it?",
+      "japanese": "もう6時半だよね？",
+      "transliteration": "Mou roku-ji han da yo ne?",
+      "category": "Time",
+      "generated_at": "2026-12-09T17:10:29.549093"
+    },
+    {
+      "english": "I usually get up at seven.",
+      "japanese": "だいたい7時に起きるよ。",
+      "transliteration": "Daitai shichi-ji ni okiru yo",
+      "category": "Time",
+      "generated_at": "2026-12-09T17:10:29.549105"
+    },
+    {
+      "english": "Let’s go, it’s past nine already.",
+      "japanese": "行こう、もう9時過ぎてる。",
+      "transliteration": "Ikou, mou ku-ji sugiteru",
+      "category": "Time",
+      "generated_at": "2026-12-09T17:10:29.549107"
     }
   ],
-  "last_updated": "2026-12-09T06:49:59.453735"
+  "last_updated": "2026-12-09T17:10:29.549109"
 }
