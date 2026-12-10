@@ -35062,7 +35062,28 @@
       "transliteration": "Kore tetsudatte kureru?",
       "category": "Friends",
       "generated_at": "2026-12-10T00:17:51.356542"
+    },
+    {
+      "english": "Nice to meet you, how are you?",
+      "japanese": "はじめまして、調子はどうですか。",
+      "transliteration": "Hajimemashite, chōshi wa dō desu ka.",
+      "category": "Small Talk",
+      "generated_at": "2026-12-10T10:30:39.438914"
+    },
+    {
+      "english": "It’s getting busy at work, huh?",
+      "japanese": "仕事、ちょっと忙しくなってきましたね。",
+      "transliteration": "Shigoto, chotto isogashiku natte kimashita ne.",
+      "category": "Small Talk",
+      "generated_at": "2026-12-10T10:30:39.438928"
+    },
+    {
+      "english": "What did you do this weekend?",
+      "japanese": "この週末は何してましたか。",
+      "transliteration": "Kono shūmatsu wa nani shite mashita ka.",
+      "category": "Small Talk",
+      "generated_at": "2026-12-10T10:30:39.438930"
     }
   ],
-  "last_updated": "2026-12-10T00:17:51.356545"
+  "last_updated": "2026-12-10T10:30:39.438932"
 }
