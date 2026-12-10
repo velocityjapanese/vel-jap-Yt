@@ -35041,7 +35041,28 @@
       "transliteration": "Ikou, mou ku-ji sugiteru",
       "category": "Time",
       "generated_at": "2026-12-09T17:10:29.549107"
+    },
+    {
+      "english": "What are you up to today?",
+      "japanese": "今日、なにしてるの？",
+      "transliteration": "Kyou, nani shiteru no?",
+      "category": "Friends",
+      "generated_at": "2026-12-10T00:17:51.356523"
+    },
+    {
+      "english": "I’m on my way now, okay?",
+      "japanese": "今向かってるよ、いい？",
+      "transliteration": "Ima mukatteru yo, ii?",
+      "category": "Friends",
+      "generated_at": "2026-12-10T00:17:51.356540"
+    },
+    {
+      "english": "Could you help me with this?",
+      "japanese": "これ手伝ってくれる？",
+      "transliteration": "Kore tetsudatte kureru?",
+      "category": "Friends",
+      "generated_at": "2026-12-10T00:17:51.356542"
     }
   ],
-  "last_updated": "2026-12-09T17:10:29.549109"
+  "last_updated": "2026-12-10T00:17:51.356545"
 }
