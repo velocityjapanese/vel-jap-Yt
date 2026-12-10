@@ -35083,7 +35083,28 @@
       "transliteration": "Kono shūmatsu wa nani shite mashita ka.",
       "category": "Small Talk",
       "generated_at": "2026-12-10T10:30:39.438930"
+    },
+    {
+      "english": "I’ll figure out the timeline, step by step.",
+      "japanese": "日程の流れ、順番に決めよう。",
+      "transliteration": "Nittei no nagare, junban ni kimeyō.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T18:42:59.148679"
+    },
+    {
+      "english": "First, let’s decide the meeting place.",
+      "japanese": "まず集合場所を決めよう。",
+      "transliteration": "Mazu shūgō basho o kimeyō.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T18:42:59.148692"
+    },
+    {
+      "english": "We can adjust the plan if needed.",
+      "japanese": "必要なら予定はあとで調整しよう。",
+      "transliteration": "Hitsuyō nara yotei wa ato de chōsei shiyō.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T18:42:59.148693"
     }
   ],
-  "last_updated": "2026-12-10T10:30:39.438932"
+  "last_updated": "2026-12-10T18:42:59.148694"
 }
