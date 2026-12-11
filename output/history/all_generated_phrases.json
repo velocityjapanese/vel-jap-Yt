@@ -35104,7 +35104,28 @@
       "transliteration": "Hitsuyō nara yotei wa ato de chōsei shiyō.",
       "category": "Making Plans",
       "generated_at": "2026-12-10T18:42:59.148693"
+    },
+    {
+      "english": "Go straight ahead, then turn left.",
+      "japanese": "まっすぐ進んで, 左に曲がってください。",
+      "transliteration": "Massugu susunde, hidari ni magatte kudasai.",
+      "category": "Directions",
+      "generated_at": "2026-12-11T02:50:19.048704"
+    },
+    {
+      "english": "Cross the street, and keep walking.",
+      "japanese": "道を渡って, そのまま歩いてください。",
+      "transliteration": "Michi o watatte, sono mama aruite kudasai.",
+      "category": "Directions",
+      "generated_at": "2026-12-11T02:50:19.048720"
+    },
+    {
+      "english": "Go straight, you'll see it soon.",
+      "japanese": "そのまま行くと, すぐ見えます。",
+      "transliteration": "Sono mama iku to, sugu miemasu.",
+      "category": "Directions",
+      "generated_at": "2026-12-11T02:50:19.048722"
     }
   ],
-  "last_updated": "2026-12-10T18:42:59.148694"
+  "last_updated": "2026-12-11T02:50:19.048725"
 }
