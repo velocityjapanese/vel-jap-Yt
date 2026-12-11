@@ -35125,7 +35125,28 @@
       "transliteration": "Sono mama iku to, sugu miemasu.",
       "category": "Directions",
       "generated_at": "2026-12-11T02:50:19.048722"
+    },
+    {
+      "english": "It’s getting colder, isn’t it?",
+      "japanese": "だんだん寒くなってきたね。",
+      "transliteration": "Dan dan samuku natte kita ne",
+      "category": "Weather",
+      "generated_at": "2026-12-11T11:38:14.086110"
+    },
+    {
+      "english": "Looks like it’ll snow soon.",
+      "japanese": "そろそろ雪が降りそうだね。",
+      "transliteration": "Soro soro yuki ga furi souchi da ne",
+      "category": "Weather",
+      "generated_at": "2026-12-11T11:38:14.086125"
+    },
+    {
+      "english": "The air feels so muggy today.",
+      "japanese": "今日、むし暑いね。",
+      "transliteration": "Kyo, mushibatsui ne",
+      "category": "Weather",
+      "generated_at": "2026-12-11T11:38:14.086127"
     }
   ],
-  "last_updated": "2026-12-11T02:50:19.048725"
+  "last_updated": "2026-12-11T11:38:14.086129"
 }
