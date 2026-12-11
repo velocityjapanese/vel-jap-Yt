@@ -35146,7 +35146,28 @@
       "transliteration": "Kyo, mushibatsui ne",
       "category": "Weather",
       "generated_at": "2026-12-11T11:38:14.086127"
+    },
+    {
+      "english": "Nice work today, you did well.",
+      "japanese": "今日もいい感じだね、よくできたよ。",
+      "transliteration": "Kyou mo ii kanji da ne, yoku dekita yo.",
+      "category": "Compliments",
+      "generated_at": "2026-12-11T19:57:51.096399"
+    },
+    {
+      "english": "Your smile makes the day better.",
+      "japanese": "その笑顔で、元気になるよ。",
+      "transliteration": "Sono egao de, genki ni naru yo.",
+      "category": "Compliments",
+      "generated_at": "2026-12-11T19:57:51.096412"
+    },
+    {
+      "english": "You’re getting better at speaking Japanese.",
+      "japanese": "日本語、どんどん話せるようになってるね。",
+      "transliteration": "Nihongo, don don hanaseru you ni natteru ne.",
+      "category": "Compliments",
+      "generated_at": "2026-12-11T19:57:51.096414"
     }
   ],
-  "last_updated": "2026-12-11T11:38:14.086129"
+  "last_updated": "2026-12-11T19:57:51.096416"
 }
