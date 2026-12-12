@@ -35188,7 +35188,28 @@
       "transliteration": "Kono mondai, chotto tetsudatte.",
       "category": "School",
       "generated_at": "2026-12-12T02:43:14.368503"
+    },
+    {
+      "english": "You free this weekend, maybe?",
+      "japanese": "今週末、空いてる？",
+      "transliteration": "Ima shuumatsu, aiteru?",
+      "category": "Dating",
+      "generated_at": "2026-12-12T11:53:59.328485"
+    },
+    {
+      "english": "How about grabbing dinner together?",
+      "japanese": "いっしょにご飯、行かない？",
+      "transliteration": "Issho ni gohan, ikanai?",
+      "category": "Dating",
+      "generated_at": "2026-12-12T11:53:59.328498"
+    },
+    {
+      "english": "Let’s meet after work, okay?",
+      "japanese": "仕事終わりに会わない？",
+      "transliteration": "Shigoto owarini awanai?",
+      "category": "Dating",
+      "generated_at": "2026-12-12T11:53:59.328499"
     }
   ],
-  "last_updated": "2026-12-12T02:43:14.368505"
+  "last_updated": "2026-12-12T11:53:59.328501"
 }
