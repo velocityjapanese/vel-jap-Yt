@@ -35167,7 +35167,28 @@
       "transliteration": "Nihongo, don don hanaseru you ni natteru ne.",
       "category": "Compliments",
       "generated_at": "2026-12-11T19:57:51.096414"
+    },
+    {
+      "english": "Where is the classroom, please?",
+      "japanese": "クラスはどこですか、お願いします。",
+      "transliteration": "Kurasu wa doko desu ka, onegai shimasu.",
+      "category": "School",
+      "generated_at": "2026-12-12T02:43:14.368487"
+    },
+    {
+      "english": "May I borrow a ruler, please?",
+      "japanese": "ものさし、かしてもらえますか。",
+      "transliteration": "Monosashi, kashite moraemasu ka.",
+      "category": "School",
+      "generated_at": "2026-12-12T02:43:14.368502"
+    },
+    {
+      "english": "I need help with this question.",
+      "japanese": "この問題、ちょっと手伝って。",
+      "transliteration": "Kono mondai, chotto tetsudatte.",
+      "category": "School",
+      "generated_at": "2026-12-12T02:43:14.368503"
     }
   ],
-  "last_updated": "2026-12-11T19:57:51.096416"
+  "last_updated": "2026-12-12T02:43:14.368505"
 }
