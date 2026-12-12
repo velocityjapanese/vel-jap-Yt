@@ -35209,7 +35209,28 @@
       "transliteration": "Shigoto owarini awanai?",
       "category": "Dating",
       "generated_at": "2026-12-12T11:53:59.328499"
+    },
+    {
+      "english": "Can you send me the updated file?",
+      "japanese": "更新したファイル、送ってもらえますか。",
+      "transliteration": "Kōshin shita fairu, okutte moraemasu ka.",
+      "category": "Work",
+      "generated_at": "2026-12-12T18:43:49.388842"
+    },
+    {
+      "english": "Please handle this task today.",
+      "japanese": "今日この仕事、お願いします。",
+      "transliteration": "Kyou kono shigoto, onegaishimasu.",
+      "category": "Work",
+      "generated_at": "2026-12-12T18:43:49.388858"
+    },
+    {
+      "english": "I’ll review it after lunch.",
+      "japanese": "昼休み後に確認します。",
+      "transliteration": "Hiruyasumi ato ni kakunin shimasu.",
+      "category": "Work",
+      "generated_at": "2026-12-12T18:43:49.388860"
     }
   ],
-  "last_updated": "2026-12-12T11:53:59.328501"
+  "last_updated": "2026-12-12T18:43:49.388862"
 }
