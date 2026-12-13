@@ -35251,7 +35251,28 @@
       "transliteration": "Sukoshi hayame ni chekku in dekimasu ka?",
       "category": "Hotel",
       "generated_at": "2026-12-13T01:25:36.944101"
+    },
+    {
+      "english": "I forgot my password, sorry.",
+      "japanese": "パスワードを忘れちゃいました。すみません。",
+      "transliteration": "Pasuwado o wasurechaimashita. Sumimasen.",
+      "category": "Technology",
+      "generated_at": "2026-12-13T09:43:08.314059"
+    },
+    {
+      "english": "This page won't load.",
+      "japanese": "このページ、読み込みません。",
+      "transliteration": "Kono pēji, yomi komimasen.",
+      "category": "Technology",
+      "generated_at": "2026-12-13T09:43:08.314073"
+    },
+    {
+      "english": "The screen is too dim.",
+      "japanese": "画面が暗すぎます。",
+      "transliteration": "Gamen ga kurasugimasu.",
+      "category": "Technology",
+      "generated_at": "2026-12-13T09:43:08.314075"
     }
   ],
-  "last_updated": "2026-12-13T01:25:36.944103"
+  "last_updated": "2026-12-13T09:43:08.314077"
 }
