@@ -35230,7 +35230,28 @@
       "transliteration": "Hiruyasumi ato ni kakunin shimasu.",
       "category": "Work",
       "generated_at": "2026-12-12T18:43:49.388860"
+    },
+    {
+      "english": "Where is the breakfast time, please?",
+      "japanese": "朝食は何時からですか、すみません。",
+      "transliteration": "Asagohan wa nanji kara desu ka, sumimasen.",
+      "category": "Hotel",
+      "generated_at": "2026-12-13T01:25:36.944084"
+    },
+    {
+      "english": "Do I need a key card for the room?",
+      "japanese": "部屋はカードキーが必要ですか？",
+      "transliteration": "Heya wa kādo kī ga hitsuyō desu ka?",
+      "category": "Hotel",
+      "generated_at": "2026-12-13T01:25:36.944099"
+    },
+    {
+      "english": "Can I check in a bit early?",
+      "japanese": "少し早めにチェックインできますか？",
+      "transliteration": "Sukoshi hayame ni chekku in dekimasu ka?",
+      "category": "Hotel",
+      "generated_at": "2026-12-13T01:25:36.944101"
     }
   ],
-  "last_updated": "2026-12-12T18:43:49.388862"
+  "last_updated": "2026-12-13T01:25:36.944103"
 }
