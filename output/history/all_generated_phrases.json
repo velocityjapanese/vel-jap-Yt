@@ -35272,7 +35272,28 @@
       "transliteration": "Gamen ga kurasugimasu.",
       "category": "Technology",
       "generated_at": "2026-12-13T09:43:08.314075"
+    },
+    {
+      "english": "Thanks for updating me so fast.",
+      "japanese": "早く連絡くれて助かります。",
+      "transliteration": "Hayaku renraku kurete tasukarimasu.",
+      "category": "Business",
+      "generated_at": "2026-12-13T18:11:07.413485"
+    },
+    {
+      "english": "Please share the latest numbers with us.",
+      "japanese": "最新の数字を教えてください。",
+      "transliteration": "Saishin no suuji o oshiete kudasai.",
+      "category": "Business",
+      "generated_at": "2026-12-13T18:11:07.413496"
+    },
+    {
+      "english": "Can we confirm the time today?",
+      "japanese": "今日の時間、確認してもいいですか。",
+      "transliteration": "Kyou no jikan, kakunin shite mo ii desu ka.",
+      "category": "Business",
+      "generated_at": "2026-12-13T18:11:07.413498"
     }
   ],
-  "last_updated": "2026-12-13T09:43:08.314077"
+  "last_updated": "2026-12-13T18:11:07.413500"
 }
