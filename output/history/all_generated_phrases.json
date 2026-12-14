@@ -35314,7 +35314,28 @@
       "transliteration": "Kono hoomu, Nozomi desu ka.",
       "category": "Travel",
       "generated_at": "2026-12-14T01:14:27.384236"
+    },
+    {
+      "english": "I feel tired today, just a bit.",
+      "japanese": "今日はちょっと疲れた。",
+      "transliteration": "Kyo wa chotto tsukareta.",
+      "category": "Health",
+      "generated_at": "2026-12-14T10:01:57.811671"
+    },
+    {
+      "english": "I slept poorly last night, I think.",
+      "japanese": "昨夜あんまり眠れなかった。",
+      "transliteration": "Saku ya anmari nemurenakatta.",
+      "category": "Health",
+      "generated_at": "2026-12-14T10:01:57.811692"
+    },
+    {
+      "english": "My body aches, especially my back.",
+      "japanese": "体がだるい、背中もつらい。",
+      "transliteration": "Karada ga darui, senaka mo tsurai.",
+      "category": "Health",
+      "generated_at": "2026-12-14T10:01:57.811694"
     }
   ],
-  "last_updated": "2026-12-14T01:14:27.384239"
+  "last_updated": "2026-12-14T10:01:57.811697"
 }
