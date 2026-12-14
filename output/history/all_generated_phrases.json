@@ -35335,7 +35335,28 @@
       "transliteration": "Karada ga darui, senaka mo tsurai.",
       "category": "Health",
       "generated_at": "2026-12-14T10:01:57.811694"
+    },
+    {
+      "english": "I like baking bread on holidays, too",
+      "japanese": "休みの日もパンを焼くの、好きです",
+      "transliteration": "Yasumi no hi mo pan o yaku no, suki desu",
+      "category": "Hobbies",
+      "generated_at": "2026-12-14T19:51:10.310222"
+    },
+    {
+      "english": "I practice guitar at night, quietly",
+      "japanese": "夜はギターをこっそり練習してます",
+      "transliteration": "Yoru wa gitaa o kossori renshuu shitemasu",
+      "category": "Hobbies",
+      "generated_at": "2026-12-14T19:51:10.310240"
+    },
+    {
+      "english": "I go to the library, after work",
+      "japanese": "仕事のあと図書館に行きます",
+      "transliteration": "Shigoto no ato toshokan ni ikimasu",
+      "category": "Hobbies",
+      "generated_at": "2026-12-14T19:51:10.310242"
     }
   ],
-  "last_updated": "2026-12-14T10:01:57.811697"
+  "last_updated": "2026-12-14T19:51:10.310245"
 }
