@@ -35293,7 +35293,28 @@
       "transliteration": "Kyou no jikan, kakunin shite mo ii desu ka.",
       "category": "Business",
       "generated_at": "2026-12-13T18:11:07.413498"
+    },
+    {
+      "english": "Where should I get off for Asakusa?",
+      "japanese": "浅草はどこで降りればいいですか。",
+      "transliteration": "Asakusa wa doko de orireba ii desu ka.",
+      "category": "Travel",
+      "generated_at": "2026-12-14T01:14:27.384219"
+    },
+    {
+      "english": "How much is a one-day subway pass?",
+      "japanese": "一日乗車券はいくらですか。",
+      "transliteration": "Ichinichi joushaken wa ikura desu ka.",
+      "category": "Travel",
+      "generated_at": "2026-12-14T01:14:27.384235"
+    },
+    {
+      "english": "Is this platform for the Shinkansen?",
+      "japanese": "このホーム、のぞみですか。",
+      "transliteration": "Kono hoomu, Nozomi desu ka.",
+      "category": "Travel",
+      "generated_at": "2026-12-14T01:14:27.384236"
     }
   ],
-  "last_updated": "2026-12-13T18:11:07.413500"
+  "last_updated": "2026-12-14T01:14:27.384239"
 }
