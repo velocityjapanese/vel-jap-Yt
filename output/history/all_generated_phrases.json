@@ -35377,7 +35377,28 @@
       "transliteration": "Min'na, oyatsu dekita yo.",
       "category": "Family",
       "generated_at": "2026-12-15T06:56:00.520180"
+    },
+    {
+      "english": "Sorry, I messed up the timing.",
+      "japanese": "すみません、時間のこと間違えました。",
+      "transliteration": "Sumimasen, jikan no koto machigaemashita.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-15T16:05:44.517762"
+    },
+    {
+      "english": "Sorry, I didn’t hear you clearly.",
+      "japanese": "すみません、ちゃんと聞こえなかったです。",
+      "transliteration": "Sumimasen, chanto kikoenakatta desu.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-15T16:05:44.517778"
+    },
+    {
+      "english": "Sorry, I forgot what you said.",
+      "japanese": "ごめん、言ってたこと忘れてた。",
+      "transliteration": "Gomen, itte ta koto wasurete ta.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-15T16:05:44.517780"
     }
   ],
-  "last_updated": "2026-12-15T06:56:00.520182"
+  "last_updated": "2026-12-15T16:05:44.517782"
 }
