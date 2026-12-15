@@ -35356,7 +35356,28 @@
       "transliteration": "Shigoto no ato toshokan ni ikimasu",
       "category": "Hobbies",
       "generated_at": "2026-12-14T19:51:10.310242"
+    },
+    {
+      "english": "Mom, I got home safely.",
+      "japanese": "お母さん、無事に帰ったよ。",
+      "transliteration": "Okaa san, buji ni kaetta yo.",
+      "category": "Family",
+      "generated_at": "2026-12-15T06:56:00.520161"
+    },
+    {
+      "english": "Dad, can we talk for a minute?",
+      "japanese": "お父さん、ちょっと話せる？",
+      "transliteration": "Otou san, chotto hanaseru?",
+      "category": "Family",
+      "generated_at": "2026-12-15T06:56:00.520178"
+    },
+    {
+      "english": "Everyone, the snacks are ready.",
+      "japanese": "みんな、おやつできたよ。",
+      "transliteration": "Min'na, oyatsu dekita yo.",
+      "category": "Family",
+      "generated_at": "2026-12-15T06:56:00.520180"
     }
   ],
-  "last_updated": "2026-12-14T19:51:10.310245"
+  "last_updated": "2026-12-15T06:56:00.520182"
 }
