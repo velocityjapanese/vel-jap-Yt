@@ -35461,7 +35461,28 @@
       "transliteration": "Shibuya-eki made onegaishimasu.",
       "category": "Taxi",
       "generated_at": "2026-12-16T09:53:20.464428"
+    },
+    {
+      "english": "What specialty drinks do you have?",
+      "japanese": "おすすめのドリンクありますか？",
+      "transliteration": "Osusume no dorinku arimasu ka?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-16T14:43:25.641707"
+    },
+    {
+      "english": "Could I get a medium iced coffee?",
+      "japanese": "アイスコーヒーの中でお願いします。",
+      "transliteration": "Aisukōhī no naka de onegaishimasu",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-16T14:43:25.641724"
+    },
+    {
+      "english": "Do you have oat milk today?",
+      "japanese": "オーツミルクありますか？",
+      "transliteration": "ōtsumiruku arimasu ka?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-16T14:43:25.641725"
     }
   ],
-  "last_updated": "2026-12-16T09:53:20.464431"
+  "last_updated": "2026-12-16T14:43:25.641727"
 }
