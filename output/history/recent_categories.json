@@ -1,6 +1,5 @@
 {
   "recent_categories": [
-    "Food",
     "Emotions",
     "Daily Routine",
     "Time",
@@ -24,7 +23,8 @@
     "Emergency",
     "Numbers",
     "Taxi",
-    "Coffee Shop"
+    "Coffee Shop",
+    "Restaurant"
   ],
-  "last_updated": "2026-12-16T14:43:14.455595"
+  "last_updated": "2026-12-16T19:33:58.874874"
 }
