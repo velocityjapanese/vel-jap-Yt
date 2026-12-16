@@ -35419,7 +35419,28 @@
       "transliteration": "Ochitsuite, watashitachi wa daijoubu desu.",
       "category": "Emergency",
       "generated_at": "2026-12-15T23:36:22.637769"
+    },
+    {
+      "english": "I have four apples, today.",
+      "japanese": "今日はりんごが四つあります。",
+      "transliteration": "Kyo wa ringo ga yottsu arimasu.",
+      "category": "Numbers",
+      "generated_at": "2026-12-16T04:30:50.122438"
+    },
+    {
+      "english": "Could you give me one more?",
+      "japanese": "もう一つ、もらえますか。",
+      "transliteration": "Mou hitotsu, moraemasu ka.",
+      "category": "Numbers",
+      "generated_at": "2026-12-16T04:30:50.122452"
+    },
+    {
+      "english": "That’s exactly six times.",
+      "japanese": "それ、ちょうど六回だよ。",
+      "transliteration": "Sore, chodo rokkai da yo.",
+      "category": "Numbers",
+      "generated_at": "2026-12-16T04:30:50.122455"
     }
   ],
-  "last_updated": "2026-12-15T23:36:22.637771"
+  "last_updated": "2026-12-16T04:30:50.122457"
 }
