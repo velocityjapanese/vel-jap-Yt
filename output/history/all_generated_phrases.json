@@ -35440,7 +35440,28 @@
       "transliteration": "Sore, chodo rokkai da yo.",
       "category": "Numbers",
       "generated_at": "2026-12-16T04:30:50.122455"
+    },
+    {
+      "english": "Hello, can I get a taxi?",
+      "japanese": "すみません、タクシー呼べますか？",
+      "transliteration": "Sumimasen, takushii yobemasu ka?",
+      "category": "Taxi",
+      "generated_at": "2026-12-16T09:53:20.464411"
+    },
+    {
+      "english": "Taxi, please. I’m in a hurry.",
+      "japanese": "タクシーお願いします、急いでます。",
+      "transliteration": "Takushii onegaishimasu, isoidemasu.",
+      "category": "Taxi",
+      "generated_at": "2026-12-16T09:53:20.464427"
+    },
+    {
+      "english": "Take me to Shibuya Station, please.",
+      "japanese": "渋谷駅までお願いします。",
+      "transliteration": "Shibuya-eki made onegaishimasu.",
+      "category": "Taxi",
+      "generated_at": "2026-12-16T09:53:20.464428"
     }
   ],
-  "last_updated": "2026-12-16T04:30:50.122457"
+  "last_updated": "2026-12-16T09:53:20.464431"
 }
