@@ -35524,7 +35524,28 @@
       "transliteration": "Konnichiwa, anata to nihongo o renshuu shitai desu.",
       "category": "Introductions",
       "generated_at": "2026-12-17T02:31:48.718310"
+    },
+    {
+      "english": "I’m in the mood for curry.",
+      "japanese": "カレーが食べたい気分です。",
+      "transliteration": "Karee ga tabetai kibun desu.",
+      "category": "Food",
+      "generated_at": "2026-12-17T10:16:49.242005"
+    },
+    {
+      "english": "Can you make it less spicy?",
+      "japanese": "辛さを控えめにできますか？",
+      "transliteration": "Kara-sa o hikaeme ni dekimasu ka?",
+      "category": "Food",
+      "generated_at": "2026-12-17T10:16:49.242019"
+    },
+    {
+      "english": "Do you have ramen with shoyu?",
+      "japanese": "しょうゆ味のラーメンありますか？",
+      "transliteration": "Shouyu aji no raamen arimasu ka?",
+      "category": "Food",
+      "generated_at": "2026-12-17T10:16:49.242020"
     }
   ],
-  "last_updated": "2026-12-17T02:31:48.718313"
+  "last_updated": "2026-12-17T10:16:49.242021"
 }
