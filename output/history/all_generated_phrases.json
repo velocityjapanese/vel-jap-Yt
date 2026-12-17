@@ -35503,7 +35503,28 @@
       "transliteration": "Gyoza wa yaki desu ka.",
       "category": "Restaurant",
       "generated_at": "2026-12-16T19:34:08.858880"
+    },
+    {
+      "english": "Hey, I just started learning Japanese.",
+      "japanese": "ねえ、日本語を始めたばかりです。",
+      "transliteration": "Nee, nihongo o hajimeta bakari desu.",
+      "category": "Introductions",
+      "generated_at": "2026-12-17T02:31:48.718294"
+    },
+    {
+      "english": "Hi there, I’m picking up Japanese.",
+      "japanese": "こんにちは、日本語を勉強し始めました。",
+      "transliteration": "Konnichiwa, nihongo o benkyou shi hajimemashita.",
+      "category": "Introductions",
+      "generated_at": "2026-12-17T02:31:48.718308"
+    },
+    {
+      "english": "Hi, I’d like to practice Japanese with you.",
+      "japanese": "こんにちは、あなたと日本語を練習したいです。",
+      "transliteration": "Konnichiwa, anata to nihongo o renshuu shitai desu.",
+      "category": "Introductions",
+      "generated_at": "2026-12-17T02:31:48.718310"
     }
   ],
-  "last_updated": "2026-12-16T19:34:08.858881"
+  "last_updated": "2026-12-17T02:31:48.718313"
 }
