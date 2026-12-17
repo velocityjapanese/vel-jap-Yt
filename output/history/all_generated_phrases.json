@@ -35545,7 +35545,28 @@
       "transliteration": "Shouyu aji no raamen arimasu ka?",
       "category": "Food",
       "generated_at": "2026-12-17T10:16:49.242020"
+    },
+    {
+      "english": "Where can I buy a prepaid card?",
+      "japanese": "プリペイドカードはどこで買えますか。",
+      "transliteration": "Puripēdo kādo wa doko de kaemasu ka.",
+      "category": "Airport",
+      "generated_at": "2026-12-17T15:59:53.692243"
+    },
+    {
+      "english": "Could you help me find my seat?",
+      "japanese": "席の場所、教えてもらえますか。",
+      "transliteration": "Seki no basho, oshiete moraemasu ka.",
+      "category": "Airport",
+      "generated_at": "2026-12-17T15:59:53.692255"
+    },
+    {
+      "english": "I think I'm late, please hurry.",
+      "japanese": "遅れそうなので、急いでください。",
+      "transliteration": "Okuresō nano de, isoide kudasai.",
+      "category": "Airport",
+      "generated_at": "2026-12-17T15:59:53.692257"
     }
   ],
-  "last_updated": "2026-12-17T10:16:49.242021"
+  "last_updated": "2026-12-17T15:59:53.692259"
 }
