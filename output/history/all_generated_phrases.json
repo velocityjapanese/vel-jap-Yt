@@ -35566,7 +35566,28 @@
       "transliteration": "Okuresō nano de, isoide kudasai.",
       "category": "Airport",
       "generated_at": "2026-12-17T15:59:53.692257"
+    },
+    {
+      "english": "I’m just looking, no need help.",
+      "japanese": "見てるだけですので、手はいいですか。",
+      "transliteration": "Miteru dake desu node, te wa ii desu ka.",
+      "category": "Shopping",
+      "generated_at": "2026-12-18T01:32:47.248026"
+    },
+    {
+      "english": "Is this price for one item?",
+      "japanese": "この値段は一つ分ですか。",
+      "transliteration": "Kono nedan wa hitotsu bun desu ka.",
+      "category": "Shopping",
+      "generated_at": "2026-12-18T01:32:47.248046"
+    },
+    {
+      "english": "Where do I pick up my order?",
+      "japanese": "注文したのはどこで受け取るの？",
+      "transliteration": "Chuumon shita no wa doko de uketoru no?",
+      "category": "Shopping",
+      "generated_at": "2026-12-18T01:32:47.248048"
     }
   ],
-  "last_updated": "2026-12-17T15:59:53.692259"
+  "last_updated": "2026-12-18T01:32:47.248050"
 }
