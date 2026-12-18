@@ -35587,7 +35587,28 @@
       "transliteration": "Chuumon shita no wa doko de uketoru no?",
       "category": "Shopping",
       "generated_at": "2026-12-18T01:32:47.248048"
+    },
+    {
+      "english": "Good morning! How’s your morning going?",
+      "japanese": "おはようございます。調子どう？",
+      "transliteration": "Ohayou gozaimasu. Choushi dou?",
+      "category": "Greetings",
+      "generated_at": "2026-12-18T09:56:30.086723"
+    },
+    {
+      "english": "Hello! Are you doing okay today?",
+      "japanese": "こんにちは。今日、大丈夫？",
+      "transliteration": "Konnichiwa. Kyou, daijoubu?",
+      "category": "Greetings",
+      "generated_at": "2026-12-18T09:56:30.086736"
+    },
+    {
+      "english": "Hey! What brings you here today?",
+      "japanese": "ねえ、今日はどうしたの？",
+      "transliteration": "Nee, kyou wa doushita no?",
+      "category": "Greetings",
+      "generated_at": "2026-12-18T09:56:30.086737"
     }
   ],
-  "last_updated": "2026-12-18T01:32:47.248050"
+  "last_updated": "2026-12-18T09:56:30.086739"
 }
