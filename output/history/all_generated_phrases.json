@@ -35608,7 +35608,28 @@
       "transliteration": "Nee, kyou wa doushita no?",
       "category": "Greetings",
       "generated_at": "2026-12-18T09:56:30.086737"
+    },
+    {
+      "english": "Thanks for helping me today, seriously.",
+      "japanese": "今日助けてくれて、ありがとう。",
+      "transliteration": "Kyō tasukete kurete, arigatō.",
+      "category": "Friends",
+      "generated_at": "2026-12-18T15:54:50.058412"
+    },
+    {
+      "english": "No worries, it happens.",
+      "japanese": "大丈夫だよ、よくあるよ。",
+      "transliteration": "Daijōbu dayo, yoku aru yo.",
+      "category": "Friends",
+      "generated_at": "2026-12-18T15:54:50.058425"
+    },
+    {
+      "english": "I’m heading out now, see you later.",
+      "japanese": "今出るね、またあとで。",
+      "transliteration": "Ima deru ne, mata ato de.",
+      "category": "Friends",
+      "generated_at": "2026-12-18T15:54:50.058427"
     }
   ],
-  "last_updated": "2026-12-18T09:56:30.086739"
+  "last_updated": "2026-12-18T15:54:50.058429"
 }
