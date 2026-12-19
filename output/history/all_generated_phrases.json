@@ -35671,7 +35671,28 @@
       "transliteration": "Hirugohan nani tabeta no?",
       "category": "Small Talk",
       "generated_at": "2026-12-19T09:31:27.360593"
+    },
+    {
+      "english": "The weather's turning warm today.",
+      "japanese": "今日は天気があったかくなってるよ。",
+      "transliteration": "Kyo wa tenki ga atatakai natte ru yo.",
+      "category": "Weather",
+      "generated_at": "2026-12-19T15:07:36.588277"
+    },
+    {
+      "english": "It feels chilly this morning.",
+      "japanese": "今朝はひんやりしてる。",
+      "transliteration": "Kesa wa hinyaa ri shite ru.",
+      "category": "Weather",
+      "generated_at": "2026-12-19T15:07:36.588294"
+    },
+    {
+      "english": "The clouds look pretty heavy.",
+      "japanese": "雲がかなり厚そう。",
+      "transliteration": "Kumo ga kanari atsusou.",
+      "category": "Weather",
+      "generated_at": "2026-12-19T15:07:36.588295"
     }
   ],
-  "last_updated": "2026-12-19T09:31:27.360595"
+  "last_updated": "2026-12-19T15:07:36.588297"
 }
