@@ -35650,7 +35650,28 @@
       "transliteration": "Hi o kimeyo ka",
       "category": "Making Plans",
       "generated_at": "2026-12-19T01:24:29.558584"
+    },
+    {
+      "english": "How's everything going for you?",
+      "japanese": "最近どう？",
+      "transliteration": "Saikin dou?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-19T09:31:27.360572"
+    },
+    {
+      "english": "Did you have any plans today?",
+      "japanese": "今日は予定ある？",
+      "transliteration": "Kyou wa yotei aru?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-19T09:31:27.360589"
+    },
+    {
+      "english": "What did you eat for lunch?",
+      "japanese": "昼ごはん何食べたの？",
+      "transliteration": "Hirugohan nani tabeta no?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-19T09:31:27.360593"
     }
   ],
-  "last_updated": "2026-12-19T01:24:29.558586"
+  "last_updated": "2026-12-19T09:31:27.360595"
 }
