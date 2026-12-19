@@ -35629,7 +35629,28 @@
       "transliteration": "Ima deru ne, mata ato de.",
       "category": "Friends",
       "generated_at": "2026-12-18T15:54:50.058427"
+    },
+    {
+      "english": "Let’s map out what we’ll do.",
+      "japanese": "やること、いったん整理しよ。",
+      "transliteration": "Yaru koto, ittann seiri shiyo",
+      "category": "Making Plans",
+      "generated_at": "2026-12-19T01:24:29.558524"
+    },
+    {
+      "english": "We should decide the order first.",
+      "japanese": "先に順番だけ決めよう。",
+      "transliteration": "Saki ni junban dake kimeyo",
+      "category": "Making Plans",
+      "generated_at": "2026-12-19T01:24:29.558582"
+    },
+    {
+      "english": "How about we pick a day?",
+      "japanese": "日を決めようか。",
+      "transliteration": "Hi o kimeyo ka",
+      "category": "Making Plans",
+      "generated_at": "2026-12-19T01:24:29.558584"
     }
   ],
-  "last_updated": "2026-12-18T15:54:50.058429"
+  "last_updated": "2026-12-19T01:24:29.558586"
 }
