@@ -35692,7 +35692,28 @@
       "transliteration": "Kumo ga kanari atsusou.",
       "category": "Weather",
       "generated_at": "2026-12-19T15:07:36.588295"
+    },
+    {
+      "english": "Your Japanese is getting clearer.",
+      "japanese": "日本語、前よりわかりやすいね。",
+      "transliteration": "Nihongo, mae yori wakariyasui ne.",
+      "category": "Compliments",
+      "generated_at": "2026-12-20T01:05:02.897818"
+    },
+    {
+      "english": "Great job keeping up in class.",
+      "japanese": "授業についてきててすごいよ。",
+      "transliteration": "Jugyō ni tsuite kite sugōi yo.",
+      "category": "Compliments",
+      "generated_at": "2026-12-20T01:05:02.897829"
+    },
+    {
+      "english": "That sentence choice was perfect.",
+      "japanese": "その言い方、すごくいいね。",
+      "transliteration": "Sono iikata, sugoku ii ne.",
+      "category": "Compliments",
+      "generated_at": "2026-12-20T01:05:02.897831"
     }
   ],
-  "last_updated": "2026-12-19T15:07:36.588297"
+  "last_updated": "2026-12-20T01:05:02.897833"
 }
