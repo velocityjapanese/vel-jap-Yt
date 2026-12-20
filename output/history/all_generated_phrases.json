@@ -35734,7 +35734,28 @@
       "transliteration": "Tsugi no hidari de magatte, kocchi no hō ga shizuka desu.",
       "category": "Directions",
       "generated_at": "2026-12-20T09:39:00.789976"
+    },
+    {
+      "english": "You seem nice, can we talk?",
+      "japanese": "いい感じだね、少し話さない？",
+      "transliteration": "Ii kanji da ne, sukoshi hanasanai?",
+      "category": "Dating",
+      "generated_at": "2026-12-20T15:24:09.013343"
+    },
+    {
+      "english": "Would you like to get coffee sometime?",
+      "japanese": "今度、コーヒーでもどう？",
+      "transliteration": "Kondo, koohii demo dou?",
+      "category": "Dating",
+      "generated_at": "2026-12-20T15:24:09.013356"
+    },
+    {
+      "english": "I’m free this evening, how about you?",
+      "japanese": "今夜ひまなんだけど、どう？",
+      "transliteration": "Kon'ya hima nandakedo, dou?",
+      "category": "Dating",
+      "generated_at": "2026-12-20T15:24:09.013357"
     }
   ],
-  "last_updated": "2026-12-20T09:39:00.789977"
+  "last_updated": "2026-12-20T15:24:09.013359"
 }
