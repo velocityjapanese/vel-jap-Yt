@@ -35713,7 +35713,28 @@
       "transliteration": "Sono iikata, sugoku ii ne.",
       "category": "Compliments",
       "generated_at": "2026-12-20T01:05:02.897831"
+    },
+    {
+      "english": "Go straight, then turn at the park.",
+      "japanese": "まっすぐ行って, 公園で曲がってください。",
+      "transliteration": "Massugu itte, kōen de magatte kudasai.",
+      "category": "Directions",
+      "generated_at": "2026-12-20T09:39:00.789960"
+    },
+    {
+      "english": "Walk past the bookstore, then go.",
+      "japanese": "本屋を過ぎて, そのまま行ってください。",
+      "transliteration": "Hon'ya o sugite, sono mama itte kudasai.",
+      "category": "Directions",
+      "generated_at": "2026-12-20T09:39:00.789974"
+    },
+    {
+      "english": "Take the next left, it's quieter.",
+      "japanese": "次の左で曲がって, こっちの方が静かです。",
+      "transliteration": "Tsugi no hidari de magatte, kocchi no hō ga shizuka desu.",
+      "category": "Directions",
+      "generated_at": "2026-12-20T09:39:00.789976"
     }
   ],
-  "last_updated": "2026-12-20T01:05:02.897833"
+  "last_updated": "2026-12-20T09:39:00.789977"
 }
