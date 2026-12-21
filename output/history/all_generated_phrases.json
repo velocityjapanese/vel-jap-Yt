@@ -35797,7 +35797,28 @@
       "transliteration": "Choushoku wa ryoukin ni haitte imasu ka.",
       "category": "Hotel",
       "generated_at": "2026-12-21T11:00:11.521323"
+    },
+    {
+      "english": "I feel calm and steady right now.",
+      "japanese": "いま気持ちが落ち着いてる。",
+      "transliteration": "Ima kimochi ga ochitsuiteru",
+      "category": "Emotions",
+      "generated_at": "2026-12-21T19:19:47.984304"
+    },
+    {
+      "english": "I can't stop smiling today.",
+      "japanese": "今日はずっとニコニコしてる。",
+      "transliteration": "Kyou wa zutto niko niko shiteru",
+      "category": "Emotions",
+      "generated_at": "2026-12-21T19:19:47.984318"
+    },
+    {
+      "english": "I feel proud of myself.",
+      "japanese": "自分のこと、ちょっと誇らしい。",
+      "transliteration": "Jibun no koto, chotto hokorashii",
+      "category": "Emotions",
+      "generated_at": "2026-12-21T19:19:47.984321"
     }
   ],
-  "last_updated": "2026-12-21T11:00:11.521325"
+  "last_updated": "2026-12-21T19:19:47.984323"
 }
