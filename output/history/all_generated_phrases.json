@@ -35755,7 +35755,28 @@
       "transliteration": "Kon'ya hima nandakedo, dou?",
       "category": "Dating",
       "generated_at": "2026-12-20T15:24:09.013357"
+    },
+    {
+      "english": "Thanks for helping me today.",
+      "japanese": "今日手伝ってくれて、ありがとう。",
+      "transliteration": "Kyou tetsudatte kurete, arigatou.",
+      "category": "Work",
+      "generated_at": "2026-12-21T01:20:52.871595"
+    },
+    {
+      "english": "I’ll be there in about ten minutes.",
+      "japanese": "十分くらいで着くよ。",
+      "transliteration": "Juppun kurai de tsuku yo.",
+      "category": "Work",
+      "generated_at": "2026-12-21T01:20:52.871609"
+    },
+    {
+      "english": "Could you call me back, please?",
+      "japanese": "折り返し電話してくれる？",
+      "transliteration": "Ori-kaeshi denwa shite kureru?",
+      "category": "Work",
+      "generated_at": "2026-12-21T01:20:52.871610"
     }
   ],
-  "last_updated": "2026-12-20T15:24:09.013359"
+  "last_updated": "2026-12-21T01:20:52.871611"
 }
