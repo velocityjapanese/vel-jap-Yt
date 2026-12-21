@@ -35776,7 +35776,28 @@
       "transliteration": "Ori-kaeshi denwa shite kureru?",
       "category": "Work",
       "generated_at": "2026-12-21T01:20:52.871610"
+    },
+    {
+      "english": "Excuse me, where is the front desk?",
+      "japanese": "すみません、フロントはどこですか。",
+      "transliteration": "Sumimasen, furonto wa doko desu ka.",
+      "category": "Hotel",
+      "generated_at": "2026-12-21T11:00:11.521303"
+    },
+    {
+      "english": "My room key isn't working, sorry.",
+      "japanese": "ルームキーがうまく使えません。",
+      "transliteration": "Rumu-kii ga umaku tsukaemasen.",
+      "category": "Hotel",
+      "generated_at": "2026-12-21T11:00:11.521320"
+    },
+    {
+      "english": "Is breakfast included in my rate?",
+      "japanese": "朝食は料金に入っていますか。",
+      "transliteration": "Choushoku wa ryoukin ni haitte imasu ka.",
+      "category": "Hotel",
+      "generated_at": "2026-12-21T11:00:11.521323"
     }
   ],
-  "last_updated": "2026-12-21T01:20:52.871611"
+  "last_updated": "2026-12-21T11:00:11.521325"
 }
