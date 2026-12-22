@@ -35839,7 +35839,28 @@
       "transliteration": "Nanika kawattara oshiete kudasai.",
       "category": "Business",
       "generated_at": "2026-12-22T03:23:36.175140"
+    },
+    {
+      "english": "First, open the window for fresh air.",
+      "japanese": "まず窓を開けて、空気を入れる。",
+      "transliteration": "Mazu mado o akete, kuuki o ireru.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T10:39:03.014662"
+    },
+    {
+      "english": "I check the weather on my phone.",
+      "japanese": "スマホで天気を確認する。",
+      "transliteration": "Sumaho de tenki o kakunin suru.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T10:39:03.014676"
+    },
+    {
+      "english": "I make my bed quickly.",
+      "japanese": "さっと布団をたたむ。",
+      "transliteration": "Satt o futon o t atamu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T10:39:03.014678"
     }
   ],
-  "last_updated": "2026-12-22T03:23:36.175142"
+  "last_updated": "2026-12-22T10:39:03.014680"
 }
