@@ -35818,7 +35818,28 @@
       "transliteration": "Jibun no koto, chotto hokorashii",
       "category": "Emotions",
       "generated_at": "2026-12-21T19:19:47.984321"
+    },
+    {
+      "english": "I will send the invoice today.",
+      "japanese": "今日請求書を送ります。",
+      "transliteration": "Kyou seikyuu sho o okurimasu.",
+      "category": "Business",
+      "generated_at": "2026-12-22T03:23:36.175121"
+    },
+    {
+      "english": "Can you review this report for me?",
+      "japanese": "この報告書、見直してもらえますか。",
+      "transliteration": "Kono houkokusho, minaoshite moraemasu ka.",
+      "category": "Business",
+      "generated_at": "2026-12-22T03:23:36.175137"
+    },
+    {
+      "english": "Let me know if anything changes.",
+      "japanese": "何か変わったら教えてください。",
+      "transliteration": "Nanika kawattara oshiete kudasai.",
+      "category": "Business",
+      "generated_at": "2026-12-22T03:23:36.175140"
     }
   ],
-  "last_updated": "2026-12-21T19:19:47.984323"
+  "last_updated": "2026-12-22T03:23:36.175142"
 }
