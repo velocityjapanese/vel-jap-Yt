@@ -35923,7 +35923,28 @@
       "transliteration": "Koko ni suwatte mo ii desu ka.",
       "category": "School",
       "generated_at": "2026-12-23T10:38:47.013216"
+    },
+    {
+      "english": "I like drawing manga in my free time.",
+      "japanese": "ひまなとき、マンガを描くのが好きです。",
+      "transliteration": "Him a na toki, Manga o kaku no ga suki desu.",
+      "category": "Hobbies",
+      "generated_at": "2026-12-23T16:49:09.956370"
+    },
+    {
+      "english": "I go to the gym after work.",
+      "japanese": "仕事のあと、ジムに行きます。",
+      "transliteration": "Shigoto no ato, Jimu ni ikimasu.",
+      "category": "Hobbies",
+      "generated_at": "2026-12-23T16:49:09.956387"
+    },
+    {
+      "english": "I practice calligraphy for thirty minutes.",
+      "japanese": "書道を三十分くらい練習します。",
+      "transliteration": "Shodō o sanjūfun gurai renshū shimasu.",
+      "category": "Hobbies",
+      "generated_at": "2026-12-23T16:49:09.956390"
     }
   ],
-  "last_updated": "2026-12-23T10:38:47.013218"
+  "last_updated": "2026-12-23T16:49:09.956392"
 }
