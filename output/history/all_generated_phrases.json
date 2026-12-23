@@ -35881,7 +35881,28 @@
       "transliteration": "IC kaado wa doko de kaemasu ka.",
       "category": "Travel",
       "generated_at": "2026-12-22T17:07:57.495212"
+    },
+    {
+      "english": "Could you help me reset my router, please?",
+      "japanese": "ルーターを初期化してもらえますか？",
+      "transliteration": "Ru-ta- wo shokika shite moraemasu ka?",
+      "category": "Technology",
+      "generated_at": "2026-12-23T02:32:02.266747"
+    },
+    {
+      "english": "My account is locked, what should I do?",
+      "japanese": "アカウントがロックされました、どうしますか？",
+      "transliteration": "Akaunto ga rokku sare mashita, dou shimasu ka?",
+      "category": "Technology",
+      "generated_at": "2026-12-23T02:32:02.266764"
+    },
+    {
+      "english": "Is there a way to check my data usage?",
+      "japanese": "データ使用量はどこで見られますか？",
+      "transliteration": "De-ta shiyouryou wa doko de mira remasu ka?",
+      "category": "Technology",
+      "generated_at": "2026-12-23T02:32:02.266766"
     }
   ],
-  "last_updated": "2026-12-22T17:07:57.495214"
+  "last_updated": "2026-12-23T02:32:02.266767"
 }
