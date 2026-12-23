@@ -35902,7 +35902,28 @@
       "transliteration": "De-ta shiyouryou wa doko de mira remasu ka?",
       "category": "Technology",
       "generated_at": "2026-12-23T02:32:02.266766"
+    },
+    {
+      "english": "Teacher, could you explain this again?",
+      "japanese": "先生、もう一回説明してくれますか。",
+      "transliteration": "Sensei, mou ikkai setsumei shite kuremasu ka.",
+      "category": "School",
+      "generated_at": "2026-12-23T10:38:47.013199"
+    },
+    {
+      "english": "I don’t understand this part.",
+      "japanese": "このへん、よくわからないです。",
+      "transliteration": "Kono hen, yoku wakaranai desu.",
+      "category": "School",
+      "generated_at": "2026-12-23T10:38:47.013214"
+    },
+    {
+      "english": "Can I sit here, please?",
+      "japanese": "ここに座ってもいいですか。",
+      "transliteration": "Koko ni suwatte mo ii desu ka.",
+      "category": "School",
+      "generated_at": "2026-12-23T10:38:47.013216"
     }
   ],
-  "last_updated": "2026-12-23T02:32:02.266767"
+  "last_updated": "2026-12-23T10:38:47.013218"
 }
