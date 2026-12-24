@@ -35965,7 +35965,28 @@
       "transliteration": "Sumimasen, mendō ni shichaimashita.",
       "category": "Apologizing",
       "generated_at": "2026-12-24T02:44:10.851843"
+    },
+    {
+      "english": "It’s about five, I think.",
+      "japanese": "たぶん五時ぐらいだよ。",
+      "transliteration": "Tabun goji gurai da yo",
+      "category": "Time",
+      "generated_at": "2026-12-24T10:48:06.047589"
+    },
+    {
+      "english": "I have a call at ten.",
+      "japanese": "十時に電話あるの。",
+      "transliteration": "Juuji ni denwa aru no",
+      "category": "Time",
+      "generated_at": "2026-12-24T10:48:06.047606"
+    },
+    {
+      "english": "The shop opens at nine.",
+      "japanese": "店は九時に開くよ。",
+      "transliteration": "Mise wa kuuji ni hiraku yo",
+      "category": "Time",
+      "generated_at": "2026-12-24T10:48:06.047609"
     }
   ],
-  "last_updated": "2026-12-24T02:44:10.851845"
+  "last_updated": "2026-12-24T10:48:06.047611"
 }
