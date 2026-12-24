@@ -35986,7 +35986,28 @@
       "transliteration": "Mise wa kuuji ni hiraku yo",
       "category": "Time",
       "generated_at": "2026-12-24T10:48:06.047609"
+    },
+    {
+      "english": "Help, someone took my wallet!",
+      "japanese": "助けて、財布を取られました！",
+      "transliteration": "Tasukete, saifu o toraremashita!",
+      "category": "Emergency",
+      "generated_at": "2026-12-24T16:46:31.511291"
+    },
+    {
+      "english": "Emergency! I got hurt, please help.",
+      "japanese": "緊急です、ケガしました、助けてください。",
+      "transliteration": "Kinkyuu desu, kega shimashita, tasukete kudasai.",
+      "category": "Emergency",
+      "generated_at": "2026-12-24T16:46:31.511306"
+    },
+    {
+      "english": "Stop! Don’t touch my phone!",
+      "japanese": "やめて！私のスマホに触らないで！",
+      "transliteration": "Yamete! Watashi no sumaho ni sawaranaide!",
+      "category": "Emergency",
+      "generated_at": "2026-12-24T16:46:31.511307"
     }
   ],
-  "last_updated": "2026-12-24T10:48:06.047611"
+  "last_updated": "2026-12-24T16:46:31.511308"
 }
