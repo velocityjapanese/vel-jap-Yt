@@ -35944,7 +35944,28 @@
       "transliteration": "Shodō o sanjūfun gurai renshū shimasu.",
       "category": "Hobbies",
       "generated_at": "2026-12-23T16:49:09.956390"
+    },
+    {
+      "english": "Sorry, I stepped on your time.",
+      "japanese": "すみません、時間を取っちゃいました。",
+      "transliteration": "Sumimasen, jikan o totchatta mashita.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-24T02:44:10.851826"
+    },
+    {
+      "english": "Sorry, I misunderstood what you meant.",
+      "japanese": "すみません、言ってること勘違いしてました。",
+      "transliteration": "Sumimasen, itteru koto kangaichite mashita.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-24T02:44:10.851841"
+    },
+    {
+      "english": "Sorry, I made things more complicated.",
+      "japanese": "すみません、面倒にしちゃいました。",
+      "transliteration": "Sumimasen, mendō ni shichaimashita.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-24T02:44:10.851843"
     }
   ],
-  "last_updated": "2026-12-23T16:49:09.956392"
+  "last_updated": "2026-12-24T02:44:10.851845"
 }
