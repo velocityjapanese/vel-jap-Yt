@@ -36007,7 +36007,28 @@
       "transliteration": "Yamete! Watashi no sumaho ni sawaranaide!",
       "category": "Emergency",
       "generated_at": "2026-12-24T16:46:31.511307"
+    },
+    {
+      "english": "I need one more ticket.",
+      "japanese": "もう一枚チケットください。",
+      "transliteration": "Mou ichimai chiketto kudasai",
+      "category": "Numbers",
+      "generated_at": "2026-12-25T02:39:17.186688"
+    },
+    {
+      "english": "Can you give me six, please?",
+      "japanese": "六をください、お願いします。",
+      "transliteration": "Roku o kudasai, onegaishimasu",
+      "category": "Numbers",
+      "generated_at": "2026-12-25T02:39:17.186708"
+    },
+    {
+      "english": "It’s 2 o’clock, exactly.",
+      "japanese": "ちょうど二時だよ。",
+      "transliteration": "Choudo niji da yo",
+      "category": "Numbers",
+      "generated_at": "2026-12-25T02:39:17.186710"
     }
   ],
-  "last_updated": "2026-12-24T16:46:31.511308"
+  "last_updated": "2026-12-25T02:39:17.186713"
 }
