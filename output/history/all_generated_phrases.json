@@ -36049,7 +36049,28 @@
       "transliteration": "Netsu mo daibu hikite kita.",
       "category": "Health",
       "generated_at": "2026-12-25T10:56:09.953950"
+    },
+    {
+      "english": "Mom, dinner is almost ready, okay?",
+      "japanese": "お母さん、ごはんもうすぐできるよ？",
+      "transliteration": "Okaasan, gohan mou sukoshi dekiruyo?",
+      "category": "Family",
+      "generated_at": "2026-12-25T16:45:39.115402"
+    },
+    {
+      "english": "Dad, can you call me back later?",
+      "japanese": "お父さん、あとで折り返してくれる？",
+      "transliteration": "Otou san, ato de orikaeshite kureru?",
+      "category": "Family",
+      "generated_at": "2026-12-25T16:45:39.115418"
+    },
+    {
+      "english": "Mom, I’m heading out now, bye.",
+      "japanese": "お母さん、今から出かけるね、いってきます。",
+      "transliteration": "Okaasan, ima kara dekakeru ne, ittekimasu.",
+      "category": "Family",
+      "generated_at": "2026-12-25T16:45:39.115420"
     }
   ],
-  "last_updated": "2026-12-25T10:56:09.953951"
+  "last_updated": "2026-12-25T16:45:39.115422"
 }
