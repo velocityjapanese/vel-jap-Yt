@@ -36028,7 +36028,28 @@
       "transliteration": "Choudo niji da yo",
       "category": "Numbers",
       "generated_at": "2026-12-25T02:39:17.186710"
+    },
+    {
+      "english": "My nose is acting up today.",
+      "japanese": "今日は鼻がムズムズする。",
+      "transliteration": "Kyou wa hana ga muzumuzu suru.",
+      "category": "Health",
+      "generated_at": "2026-12-25T10:56:09.953936"
+    },
+    {
+      "english": "I feel a bit feverish right now.",
+      "japanese": "今、ちょっと熱っぽい。",
+      "transliteration": "Ima, chotto netsuppoi.",
+      "category": "Health",
+      "generated_at": "2026-12-25T10:56:09.953948"
+    },
+    {
+      "english": "I’m getting over a fever.",
+      "japanese": "熱もだいぶ引いてきた。",
+      "transliteration": "Netsu mo daibu hikite kita.",
+      "category": "Health",
+      "generated_at": "2026-12-25T10:56:09.953950"
     }
   ],
-  "last_updated": "2026-12-25T02:39:17.186713"
+  "last_updated": "2026-12-25T10:56:09.953951"
 }
