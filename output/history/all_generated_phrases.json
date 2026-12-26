@@ -36091,7 +36091,28 @@
       "transliteration": "Tōkyō-eki made ikemasu ka?",
       "category": "Taxi",
       "generated_at": "2026-12-26T02:24:37.728988"
+    },
+    {
+      "english": "Excuse me, where is immigration?",
+      "japanese": "すみません、出入国はどこですか？",
+      "transliteration": "Sumimasen, shutsunyukoku wa doko desu ka?",
+      "category": "Airport",
+      "generated_at": "2026-12-26T10:28:10.894850"
+    },
+    {
+      "english": "What time does my flight board?",
+      "japanese": "搭乗は何時からですか？",
+      "transliteration": "Tajō wa nanji kara desu ka?",
+      "category": "Airport",
+      "generated_at": "2026-12-26T10:28:10.894868"
+    },
+    {
+      "english": "Is there a place to sit here?",
+      "japanese": "ここ、座れるところありますか？",
+      "transliteration": "Koko, suwareru tokoro arimasu ka?",
+      "category": "Airport",
+      "generated_at": "2026-12-26T10:28:10.894869"
     }
   ],
-  "last_updated": "2026-12-26T02:24:37.728990"
+  "last_updated": "2026-12-26T10:28:10.894871"
 }
