@@ -36112,7 +36112,28 @@
       "transliteration": "Koko, suwareru tokoro arimasu ka?",
       "category": "Airport",
       "generated_at": "2026-12-26T10:28:10.894869"
+    },
+    {
+      "english": "Good morning, I’d like to order.",
+      "japanese": "おはようございます、ご注文お願いします。",
+      "transliteration": "Ohayou gozaimasu, gochuumon onegaishimasu.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-26T15:50:27.538440"
+    },
+    {
+      "english": "Is there a seasonal drink today?",
+      "japanese": "季節のドリンク、ありますか？",
+      "transliteration": "Kisetsu no dorinku, arimasu ka?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-26T15:50:27.538453"
+    },
+    {
+      "english": "I’m in the mood for something chocolatey.",
+      "japanese": "チョコ系が飲みたいです。",
+      "transliteration": "Choko-kei ga nomitai desu.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-26T15:50:27.538456"
     }
   ],
-  "last_updated": "2026-12-26T10:28:10.894871"
+  "last_updated": "2026-12-26T15:50:27.538458"
 }
