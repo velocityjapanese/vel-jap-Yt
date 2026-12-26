@@ -36070,7 +36070,28 @@
       "transliteration": "Okaasan, ima kara dekakeru ne, ittekimasu.",
       "category": "Family",
       "generated_at": "2026-12-25T16:45:39.115420"
+    },
+    {
+      "english": "Excuse me, do you have a taxi?",
+      "japanese": "すみません、タクシーありますか？",
+      "transliteration": "Sumimasen, takushii arimasu ka?",
+      "category": "Taxi",
+      "generated_at": "2026-12-26T02:24:37.728971"
+    },
+    {
+      "english": "Please take me near the station.",
+      "japanese": "駅の近くまでお願いします。",
+      "transliteration": "Eki no chikaku made onegaishimasu.",
+      "category": "Taxi",
+      "generated_at": "2026-12-26T02:24:37.728984"
+    },
+    {
+      "english": "Can you go to Tokyo Station?",
+      "japanese": "東京駅まで行けますか？",
+      "transliteration": "Tōkyō-eki made ikemasu ka?",
+      "category": "Taxi",
+      "generated_at": "2026-12-26T02:24:37.728988"
     }
   ],
-  "last_updated": "2026-12-25T16:45:39.115422"
+  "last_updated": "2026-12-26T02:24:37.728990"
 }
