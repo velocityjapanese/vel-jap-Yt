@@ -36175,7 +36175,28 @@
       "transliteration": "Karakunai de, Mairudo de onegaishimasu.",
       "category": "Food",
       "generated_at": "2026-12-27T10:37:24.222656"
+    },
+    {
+      "english": "Could we have the bill, please?",
+      "japanese": "お会計お願いします。",
+      "transliteration": "O-kaikei onegaishimasu.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-27T16:28:32.914426"
+    },
+    {
+      "english": "Is there a wait for this?",
+      "japanese": "これは混んでいますか。",
+      "transliteration": "Kore wa kondeimasu ka.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-27T16:28:32.914442"
+    },
+    {
+      "english": "We’d like one more drink.",
+      "japanese": "もう一杯お願いします。",
+      "transliteration": "Mou ippai onegaishimasu.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-27T16:28:32.914444"
     }
   ],
-  "last_updated": "2026-12-27T10:37:24.222657"
+  "last_updated": "2026-12-27T16:28:32.914446"
 }
