@@ -36133,7 +36133,28 @@
       "transliteration": "Choko-kei ga nomitai desu.",
       "category": "Coffee Shop",
       "generated_at": "2026-12-26T15:50:27.538456"
+    },
+    {
+      "english": "Excuse me, do you have this size?",
+      "japanese": "すみません、このサイズありますか？",
+      "transliteration": "Sumimasen, kono saizu arimasuka?",
+      "category": "Shopping",
+      "generated_at": "2026-12-27T01:39:32.594465"
+    },
+    {
+      "english": "Where can I find women's clothes?",
+      "japanese": "レディース服はどこですか？",
+      "transliteration": "Rediisu fuku wa doko desu ka?",
+      "category": "Shopping",
+      "generated_at": "2026-12-27T01:39:32.594484"
+    },
+    {
+      "english": "Do you have any coupons today?",
+      "japanese": "今日クーポンはありますか？",
+      "transliteration": "Kyou kuupoon wa arimasuka?",
+      "category": "Shopping",
+      "generated_at": "2026-12-27T01:39:32.594487"
     }
   ],
-  "last_updated": "2026-12-26T15:50:27.538458"
+  "last_updated": "2026-12-27T01:39:32.594489"
 }
