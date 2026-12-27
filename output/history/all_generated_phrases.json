@@ -36154,7 +36154,28 @@
       "transliteration": "Kyou kuupoon wa arimasuka?",
       "category": "Shopping",
       "generated_at": "2026-12-27T01:39:32.594487"
+    },
+    {
+      "english": "I’m hungry, what’s good today?",
+      "japanese": "お腹すいた、今日は何がおすすめ？",
+      "transliteration": "Onaka suita, kyou wa nani ga osusume?",
+      "category": "Food",
+      "generated_at": "2026-12-27T10:37:24.222641"
+    },
+    {
+      "english": "Could I have a miso soup?",
+      "japanese": "味噌汁をいただけますか？",
+      "transliteration": "Miso shiru o itadakemasu ka?",
+      "category": "Food",
+      "generated_at": "2026-12-27T10:37:24.222655"
+    },
+    {
+      "english": "Please make it mild, not spicy.",
+      "japanese": "辛くしないで、マイルドでお願いします。",
+      "transliteration": "Karakunai de, Mairudo de onegaishimasu.",
+      "category": "Food",
+      "generated_at": "2026-12-27T10:37:24.222656"
     }
   ],
-  "last_updated": "2026-12-27T01:39:32.594489"
+  "last_updated": "2026-12-27T10:37:24.222657"
 }
