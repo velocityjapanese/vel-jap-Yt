@@ -36196,7 +36196,28 @@
       "transliteration": "Mou ippai onegaishimasu.",
       "category": "Restaurant",
       "generated_at": "2026-12-27T16:28:32.914444"
+    },
+    {
+      "english": "I’m free tonight, want to meet?",
+      "japanese": "今夜ひまだけど、会わない？",
+      "transliteration": "Kon'ya hima dakedo, awanai?",
+      "category": "Friends",
+      "generated_at": "2026-12-28T02:14:28.394229"
+    },
+    {
+      "english": "Thanks, you saved my day.",
+      "japanese": "助かったよ、ほんとにありがとう。",
+      "transliteration": "Tasukatta yo, honto ni arigatou.",
+      "category": "Friends",
+      "generated_at": "2026-12-28T02:14:28.394246"
+    },
+    {
+      "english": "Don’t worry, I’ve got it.",
+      "japanese": "大丈夫、私がやるよ。",
+      "transliteration": "Daijoubu, watashi ga yaru yo.",
+      "category": "Friends",
+      "generated_at": "2026-12-28T02:14:28.394248"
     }
   ],
-  "last_updated": "2026-12-27T16:28:32.914446"
+  "last_updated": "2026-12-28T02:14:28.394251"
 }
