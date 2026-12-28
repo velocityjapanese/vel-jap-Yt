@@ -36217,7 +36217,28 @@
       "transliteration": "Daijoubu, watashi ga yaru yo.",
       "category": "Friends",
       "generated_at": "2026-12-28T02:14:28.394248"
+    },
+    {
+      "english": "Let’s choose what to do first, ok?",
+      "japanese": "まず何からやるか決めようね。",
+      "transliteration": "Mazu nani kara yaru ka kimeyou ne.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-28T12:04:28.078391"
+    },
+    {
+      "english": "What time should we meet today?",
+      "japanese": "今日、何時に会おうか。",
+      "transliteration": "Kyou, nanji ni aou ka.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-28T12:04:28.078404"
+    },
+    {
+      "english": "I’ll check costs, and you pick options.",
+      "japanese": "料金は私が調べるね、あとは選んで。",
+      "transliteration": "Ryoukin wa watashi ga shiraberu ne, a wa su wa erande.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-28T12:04:28.078406"
     }
   ],
-  "last_updated": "2026-12-28T02:14:28.394251"
+  "last_updated": "2026-12-28T12:04:28.078408"
 }
