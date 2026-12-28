@@ -36238,7 +36238,28 @@
       "transliteration": "Ryoukin wa watashi ga shiraberu ne, a wa su wa erande.",
       "category": "Making Plans",
       "generated_at": "2026-12-28T12:04:28.078406"
+    },
+    {
+      "english": "Good job, you practiced a lot.",
+      "japanese": "よくやったね、たくさん練習したね。",
+      "transliteration": "Yoku yatta ne, takusan renshuu shita ne.",
+      "category": "Compliments",
+      "generated_at": "2026-12-28T20:15:32.569706"
+    },
+    {
+      "english": "That was a clever way to say it.",
+      "japanese": "その言い方、うまいね。",
+      "transliteration": "Sono iikata, umai ne.",
+      "category": "Compliments",
+      "generated_at": "2026-12-28T20:15:32.569719"
+    },
+    {
+      "english": "You’re doing better with particles.",
+      "japanese": "助詞、前よりちゃんと使えてるよ。",
+      "transliteration": "Joshi, mae yori chanto tsukaeteru yo.",
+      "category": "Compliments",
+      "generated_at": "2026-12-28T20:15:32.569720"
     }
   ],
-  "last_updated": "2026-12-28T12:04:28.078408"
+  "last_updated": "2026-12-28T20:15:32.569721"
 }
