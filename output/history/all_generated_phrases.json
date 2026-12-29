@@ -36280,7 +36280,28 @@
       "transliteration": "Konnichiwa, mainichi nihongo no renshū o shiteimasu.",
       "category": "Introductions",
       "generated_at": "2026-12-29T04:15:44.799026"
+    },
+    {
+      "english": "Do you want to hang out tomorrow?",
+      "japanese": "明日、ちょっと会わない？",
+      "transliteration": "Ashita, chotto awanai?",
+      "category": "Dating",
+      "generated_at": "2026-12-29T11:28:12.393077"
+    },
+    {
+      "english": "I’m planning a movie night, want in?",
+      "japanese": "今度、映画見に行かない？",
+      "transliteration": "Kondo, eiga mi ni ikanai?",
+      "category": "Dating",
+      "generated_at": "2026-12-29T11:28:12.393094"
+    },
+    {
+      "english": "Let’s go somewhere cute this weekend.",
+      "japanese": "今週末、かわいいとこ行こ！",
+      "transliteration": "Konom shuumatsu, kawaii toko iko!",
+      "category": "Dating",
+      "generated_at": "2026-12-29T11:28:12.393096"
     }
   ],
-  "last_updated": "2026-12-29T04:15:44.799028"
+  "last_updated": "2026-12-29T11:28:12.393099"
 }
