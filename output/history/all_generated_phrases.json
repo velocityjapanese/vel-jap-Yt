@@ -36301,7 +36301,28 @@
       "transliteration": "Konom shuumatsu, kawaii toko iko!",
       "category": "Dating",
       "generated_at": "2026-12-29T11:28:12.393096"
+    },
+    {
+      "english": "How was your commute?",
+      "japanese": "通勤、どうだった？",
+      "transliteration": "Tsūkin, dō datta?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-29T17:29:24.347555"
+    },
+    {
+      "english": "Did you get any rest?",
+      "japanese": "休めた？",
+      "transliteration": "Yasumeta?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-29T17:29:24.347586"
+    },
+    {
+      "english": "The weather feels nice, right?",
+      "japanese": "天気、いい感じだね。",
+      "transliteration": "Tenki, ii kanji da ne.",
+      "category": "Small Talk",
+      "generated_at": "2026-12-29T17:29:24.347588"
     }
   ],
-  "last_updated": "2026-12-29T11:28:12.393099"
+  "last_updated": "2026-12-29T17:29:24.347589"
 }
