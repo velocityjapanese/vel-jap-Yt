@@ -36259,7 +36259,28 @@
       "transliteration": "Joshi, mae yori chanto tsukaeteru yo.",
       "category": "Compliments",
       "generated_at": "2026-12-28T20:15:32.569720"
+    },
+    {
+      "english": "Hi, I’m studying Japanese for travel.",
+      "japanese": "こんにちは、旅行のために日本語を勉強しています。",
+      "transliteration": "Konnichiwa, ryokō no tame ni nihongo o benkyō shiteimasu.",
+      "category": "Introductions",
+      "generated_at": "2026-12-29T04:15:44.799008"
+    },
+    {
+      "english": "Hey, I want to make Japanese friends.",
+      "japanese": "ねえ、日本の友だちを作りたいです。",
+      "transliteration": "Nee, nihon no tomodachi o tsukuritai desu.",
+      "category": "Introductions",
+      "generated_at": "2026-12-29T04:15:44.799024"
+    },
+    {
+      "english": "Hi there, I’m practicing Japanese every day.",
+      "japanese": "こんにちは、毎日日本語の練習をしています。",
+      "transliteration": "Konnichiwa, mainichi nihongo no renshū o shiteimasu.",
+      "category": "Introductions",
+      "generated_at": "2026-12-29T04:15:44.799026"
     }
   ],
-  "last_updated": "2026-12-28T20:15:32.569721"
+  "last_updated": "2026-12-29T04:15:44.799028"
 }
