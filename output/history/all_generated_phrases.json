@@ -36364,7 +36364,28 @@
       "transliteration": "Ookii kousaten no hou e itte kudasai",
       "category": "Directions",
       "generated_at": "2026-12-30T11:02:56.368710"
+    },
+    {
+      "english": "The sun is out, finally.",
+      "japanese": "やっと太陽が出てきたよ。",
+      "transliteration": "Yatto taiyō ga detekita yo.",
+      "category": "Weather",
+      "generated_at": "2026-12-30T17:35:25.470212"
+    },
+    {
+      "english": "It’s overcast, but not too bad.",
+      "japanese": "どんよりしてるけど、そこまでじゃない。",
+      "transliteration": "Don'yori shiteru kedo, soko made janai.",
+      "category": "Weather",
+      "generated_at": "2026-12-30T17:35:25.470225"
+    },
+    {
+      "english": "A light drizzle is falling now.",
+      "japanese": "今、ちょっと霧雨が降ってる。",
+      "transliteration": "Ima, chotto kirisame ga futteru.",
+      "category": "Weather",
+      "generated_at": "2026-12-30T17:35:25.470226"
     }
   ],
-  "last_updated": "2026-12-30T11:02:56.368711"
+  "last_updated": "2026-12-30T17:35:25.470228"
 }
