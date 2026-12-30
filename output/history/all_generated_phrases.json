@@ -36343,7 +36343,28 @@
       "transliteration": "Konbanwa, daijoubu desu ka?",
       "category": "Greetings",
       "generated_at": "2026-12-30T02:46:19.013165"
+    },
+    {
+      "english": "Turn left at the next street.",
+      "japanese": "次の通りを左に曲がってください。",
+      "transliteration": "Tsugi no michi o hidari ni magatte kudasai",
+      "category": "Directions",
+      "generated_at": "2026-12-30T11:02:56.368693"
+    },
+    {
+      "english": "Go straight, then turn right.",
+      "japanese": "そのまま進んで, 右に曲がります。",
+      "transliteration": "Sono mama susunde, migi ni magarimasu",
+      "category": "Directions",
+      "generated_at": "2026-12-30T11:02:56.368708"
+    },
+    {
+      "english": "Head toward the big intersection.",
+      "japanese": "大きい交差点のほうへ行ってください。",
+      "transliteration": "Ookii kousaten no hou e itte kudasai",
+      "category": "Directions",
+      "generated_at": "2026-12-30T11:02:56.368710"
     }
   ],
-  "last_updated": "2026-12-30T02:46:19.013166"
+  "last_updated": "2026-12-30T11:02:56.368711"
 }
