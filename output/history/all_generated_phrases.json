@@ -36322,7 +36322,28 @@
       "transliteration": "Tenki, ii kanji da ne.",
       "category": "Small Talk",
       "generated_at": "2026-12-29T17:29:24.347588"
+    },
+    {
+      "english": "Good morning, how’s it going?",
+      "japanese": "おはよう、調子どうですか？",
+      "transliteration": "Ohayou, choushi dou desu ka?",
+      "category": "Greetings",
+      "generated_at": "2026-12-30T02:46:19.013147"
+    },
+    {
+      "english": "Hi, thanks for meeting me today.",
+      "japanese": "こんにちは、今日は会えて嬉しいです。",
+      "transliteration": "Konnichiwa, kyou wa aete ureshii desu.",
+      "category": "Greetings",
+      "generated_at": "2026-12-30T02:46:19.013163"
+    },
+    {
+      "english": "Good evening, are you doing okay?",
+      "japanese": "こんばんは、大丈夫ですか？",
+      "transliteration": "Konbanwa, daijoubu desu ka?",
+      "category": "Greetings",
+      "generated_at": "2026-12-30T02:46:19.013165"
     }
   ],
-  "last_updated": "2026-12-29T17:29:24.347589"
+  "last_updated": "2026-12-30T02:46:19.013166"
 }
