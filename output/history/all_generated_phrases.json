@@ -36406,7 +36406,28 @@
       "transliteration": "Ryouri no mae ni te o arau",
       "category": "Daily Routine",
       "generated_at": "2026-12-31T02:50:30.105191"
+    },
+    {
+      "english": "I’d like to check in now, please.",
+      "japanese": "今からチェックインしたいです。",
+      "transliteration": "Ima kara chekkuin shitai desu",
+      "category": "Hotel",
+      "generated_at": "2026-12-31T11:25:00.835151"
+    },
+    {
+      "english": "Where can I get towels, please?",
+      "japanese": "タオルはどこでもらえますか。",
+      "transliteration": "Taoru wa doko de moraemasu ka",
+      "category": "Hotel",
+      "generated_at": "2026-12-31T11:25:00.835167"
+    },
+    {
+      "english": "I need an extra blanket, please.",
+      "japanese": "毛布をもう一枚ください。",
+      "transliteration": "Moufu o mou ikimai kudasai",
+      "category": "Hotel",
+      "generated_at": "2026-12-31T11:25:00.835168"
     }
   ],
-  "last_updated": "2026-12-31T02:50:30.105193"
+  "last_updated": "2026-12-31T11:25:00.835170"
 }
