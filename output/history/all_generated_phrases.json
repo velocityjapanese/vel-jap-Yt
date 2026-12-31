@@ -36427,7 +36427,28 @@
       "transliteration": "Moufu o mou ikimai kudasai",
       "category": "Hotel",
       "generated_at": "2026-12-31T11:25:00.835168"
+    },
+    {
+      "english": "I’ll take care of it from here.",
+      "japanese": "ここから私がやりますね。",
+      "transliteration": "Koko kara watashi ga yarimasu ne",
+      "category": "Work",
+      "generated_at": "2026-12-31T17:27:26.171419"
+    },
+    {
+      "english": "Can you make this a bit faster?",
+      "japanese": "もう少し早くしてもらえる？",
+      "transliteration": "Mou sukoshi hayaku shite moraeru?",
+      "category": "Work",
+      "generated_at": "2026-12-31T17:27:26.171436"
+    },
+    {
+      "english": "I’ll call you when I’m free.",
+      "japanese": "空いたら電話するね。",
+      "transliteration": "Aita ra denwa suru ne",
+      "category": "Work",
+      "generated_at": "2026-12-31T17:27:26.171439"
     }
   ],
-  "last_updated": "2026-12-31T11:25:00.835170"
+  "last_updated": "2026-12-31T17:27:26.171441"
 }
