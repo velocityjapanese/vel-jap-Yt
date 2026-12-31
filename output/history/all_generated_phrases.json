@@ -36385,7 +36385,28 @@
       "transliteration": "Ima, chotto kirisame ga futteru.",
       "category": "Weather",
       "generated_at": "2026-12-30T17:35:25.470226"
+    },
+    {
+      "english": "I wake up and check the time.",
+      "japanese": "目が覚めたら、時間を確認する",
+      "transliteration": "Me ga sametara, jikan o kakunin suru",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-31T02:50:30.105171"
+    },
+    {
+      "english": "I pull on my clothes and head out.",
+      "japanese": "服を着て、すぐ出かける",
+      "transliteration": "Fuku o kite, sugu dekakeru",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-31T02:50:30.105189"
+    },
+    {
+      "english": "I wash my hands before cooking.",
+      "japanese": "料理の前に手を洗う",
+      "transliteration": "Ryouri no mae ni te o arau",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-31T02:50:30.105191"
     }
   ],
-  "last_updated": "2026-12-30T17:35:25.470228"
+  "last_updated": "2026-12-31T02:50:30.105193"
 }
