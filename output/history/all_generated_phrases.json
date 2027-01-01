@@ -36448,7 +36448,28 @@
       "transliteration": "Aita ra denwa suru ne",
       "category": "Work",
       "generated_at": "2026-12-31T17:27:26.171439"
+    },
+    {
+      "english": "Do you have tickets for tonight?",
+      "japanese": "今夜のチケットありますか。",
+      "transliteration": "Kon'ya no chiketto arimasu ka.",
+      "category": "Travel",
+      "generated_at": "2027-01-01T02:49:55.176496"
+    },
+    {
+      "english": "How do I get to the museum?",
+      "japanese": "美術館へはどうやって行きますか。",
+      "transliteration": "Bijutsukan e wa dou yatte ikimasu ka.",
+      "category": "Travel",
+      "generated_at": "2027-01-01T02:49:55.176508"
+    },
+    {
+      "english": "Could I have a menu in English?",
+      "japanese": "英語のメニューありますか。",
+      "transliteration": "Eigo no menyuu arimasu ka.",
+      "category": "Travel",
+      "generated_at": "2027-01-01T02:49:55.176510"
     }
   ],
-  "last_updated": "2026-12-31T17:27:26.171441"
+  "last_updated": "2027-01-01T02:49:55.176512"
 }
