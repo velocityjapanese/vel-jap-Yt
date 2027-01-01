@@ -36490,7 +36490,28 @@
       "transliteration": "Junbi dekita yo, hajime yō.",
       "category": "School",
       "generated_at": "2027-01-01T11:37:36.020297"
+    },
+    {
+      "english": "I’m happy for you, honestly.",
+      "japanese": "あなたのことが嬉しいよ、本当に。",
+      "transliteration": "Anata no koto ga ureshii yo, hontōni.",
+      "category": "Emotions",
+      "generated_at": "2027-01-01T17:39:49.927882"
+    },
+    {
+      "english": "My heart is pounding right now.",
+      "japanese": "今、胸がドキドキしてる。",
+      "transliteration": "Ima, mune ga doko doko shiteru.",
+      "category": "Emotions",
+      "generated_at": "2027-01-01T17:39:49.927915"
+    },
+    {
+      "english": "I can’t sleep, I’m worried.",
+      "japanese": "眠れないほど不安だ。",
+      "transliteration": "Nemurenai hodo fuan da.",
+      "category": "Emotions",
+      "generated_at": "2027-01-01T17:39:49.927918"
     }
   ],
-  "last_updated": "2027-01-01T11:37:36.020299"
+  "last_updated": "2027-01-01T17:39:49.927920"
 }
