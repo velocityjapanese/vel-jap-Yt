@@ -36469,7 +36469,28 @@
       "transliteration": "Eigo no menyuu arimasu ka.",
       "category": "Travel",
       "generated_at": "2027-01-01T02:49:55.176510"
+    },
+    {
+      "english": "Excuse me, what page is this?",
+      "japanese": "すみません、これは何ページですか。",
+      "transliteration": "Sumimasen, kore wa nan peeji desu ka.",
+      "category": "School",
+      "generated_at": "2027-01-01T11:37:36.020282"
+    },
+    {
+      "english": "Please hand in your worksheet now.",
+      "japanese": "ワークシートを今出してください。",
+      "transliteration": "Wāku shīto o ima dashite kudasai.",
+      "category": "School",
+      "generated_at": "2027-01-01T11:37:36.020295"
+    },
+    {
+      "english": "I’m ready, so let’s start.",
+      "japanese": "準備できたよ、始めよう。",
+      "transliteration": "Junbi dekita yo, hajime yō.",
+      "category": "School",
+      "generated_at": "2027-01-01T11:37:36.020297"
     }
   ],
-  "last_updated": "2027-01-01T02:49:55.176512"
+  "last_updated": "2027-01-01T11:37:36.020299"
 }
