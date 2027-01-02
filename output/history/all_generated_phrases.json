@@ -36553,7 +36553,28 @@
       "transliteration": "Kyou sono fairu okuremasu ka",
       "category": "Business",
       "generated_at": "2027-01-02T10:42:10.215756"
+    },
+    {
+      "english": "Wait, it’s 3:00 already, huh?",
+      "japanese": "ちょっと、もう3時だよね。",
+      "transliteration": "Chotto, mou sanji da yo ne.",
+      "category": "Time",
+      "generated_at": "2027-01-02T16:30:20.204656"
+    },
+    {
+      "english": "The meeting starts at 2 sharp.",
+      "japanese": "会議は2時きっかりに始まります。",
+      "transliteration": "Kaigi wa ni-ji kikkari ni hajimarimasu.",
+      "category": "Time",
+      "generated_at": "2027-01-02T16:30:20.204669"
+    },
+    {
+      "english": "I’m running late again, sorry.",
+      "japanese": "また遅れる、ごめんね。",
+      "transliteration": "Mata okureru, gomen ne.",
+      "category": "Time",
+      "generated_at": "2027-01-02T16:30:20.204671"
     }
   ],
-  "last_updated": "2027-01-02T10:42:10.215758"
+  "last_updated": "2027-01-02T16:30:20.204673"
 }
