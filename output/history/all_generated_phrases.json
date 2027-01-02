@@ -36532,7 +36532,28 @@
       "transliteration": "Fuyu ni mafurā o amende masu.",
       "category": "Hobbies",
       "generated_at": "2027-01-02T02:44:48.982711"
+    },
+    {
+      "english": "Thanks for following up with me.",
+      "japanese": "フォローありがとうございます。",
+      "transliteration": "Forou arigatou gozaimasu",
+      "category": "Business",
+      "generated_at": "2027-01-02T10:42:10.215737"
+    },
+    {
+      "english": "I’m ready to start now.",
+      "japanese": "今から始められます。",
+      "transliteration": "Ima kara hajimemasu",
+      "category": "Business",
+      "generated_at": "2027-01-02T10:42:10.215754"
+    },
+    {
+      "english": "Could you send the file today?",
+      "japanese": "今日そのファイル送れますか。",
+      "transliteration": "Kyou sono fairu okuremasu ka",
+      "category": "Business",
+      "generated_at": "2027-01-02T10:42:10.215756"
     }
   ],
-  "last_updated": "2027-01-02T02:44:48.982713"
+  "last_updated": "2027-01-02T10:42:10.215758"
 }
