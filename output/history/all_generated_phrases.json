@@ -36511,7 +36511,28 @@
       "transliteration": "Nemurenai hodo fuan da.",
       "category": "Emotions",
       "generated_at": "2027-01-01T17:39:49.927918"
+    },
+    {
+      "english": "I do yoga in the morning.",
+      "japanese": "朝ヨガをしています。",
+      "transliteration": "Asa yōga o shiteimasu.",
+      "category": "Hobbies",
+      "generated_at": "2027-01-02T02:44:48.982694"
+    },
+    {
+      "english": "I watch dramas at home, sometimes.",
+      "japanese": "家でドラマを見たりします。",
+      "transliteration": "Ie de dorama o mitari shimasu.",
+      "category": "Hobbies",
+      "generated_at": "2027-01-02T02:44:48.982710"
+    },
+    {
+      "english": "I knit scarves for winter.",
+      "japanese": "冬にマフラーを編んでます。",
+      "transliteration": "Fuyu ni mafurā o amende masu.",
+      "category": "Hobbies",
+      "generated_at": "2027-01-02T02:44:48.982711"
     }
   ],
-  "last_updated": "2027-01-01T17:39:49.927920"
+  "last_updated": "2027-01-02T02:44:48.982713"
 }
